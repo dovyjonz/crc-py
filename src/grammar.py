@@ -11,10 +11,18 @@ from lexer import token
 #        | range_course
 #        | simple_course
 
+# course_conjunction : course CONJUNCTION course_conjunction
+#                    | course CONJUNCTION course
+
+# course_disjunction : course DISJUNCTION course_disjunction
+#                    | course DISJUNCTION course
+
 # expression : (expression)
-#            : course CONJUNCTION expression
-#            : expression CONJUNCTION course
-#            : course DISJUNCTION expression
-#            : expression DISJUNCTION course
-#            : course
+#            | course_conjunction CONJUNCTION (expression)
+#            | (expression) DISJUNCTION course_disjunction
+#            | course_disjunction DISJUNCTION (expression)
+#            | (expression) CONJUNCTION course_conjunction
+#            | course_conjunction
+#            | course_disjunction
+#            | course
 
