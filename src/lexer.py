@@ -74,7 +74,7 @@ class RequisiteLexer(object):
         for token in self.lexer:
             yield token
 
-lexer = RequisiteLexer()
-lexer.build()
-for token in lexer.tokenize('MATH 162 AND PHYS 162 AND ENG 101 OR (HST 440/REL 440 AND PHIL 101 OR Subject "HST" BETWEEN 100 and 199 )'):
-    print(token)
+# lexer = RequisiteLexer()
+# lexer.build()
+# for token in lexer.tokenize('MATH 162 AND PHYS 162 AND ENG 101 OR (HST 440/REL 440 AND PHIL 101 OR Subject "HST" BETWEEN 100 and 199 )'):
+#     print(token)
