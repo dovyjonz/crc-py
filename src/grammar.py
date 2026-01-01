@@ -75,7 +75,7 @@ def p_atomic_course(p):
 
 
 def p_simple_course(p):
-    '''simple_course : simple_course ADJOIN atomic_course
+    '''simple_course : atomic_course ADJOIN simple_course
                      | atomic_course'''
     if len(p) == 2:
         p[0] = p[1]
@@ -96,13 +96,13 @@ def p_course(p):
         p[0] = p[1]
 
 def p_course_conjunction(p):
-    '''course_conjunction : course CONJUNCTION course_conjunction
+    '''course_conjunction : course_conjunction CONJUNCTION course
                        | course CONJUNCTION course'''
     # p[0] = p[1] + " AND " + p[3]
     p[0] = courses.CourseConjunction(p[1], p[3])
 
 def p_course_disjunction(p):
-    '''course_disjunction : course DISJUNCTION course_disjunction
+    '''course_disjunction : course_disjunction DISJUNCTION course
                        | course DISJUNCTION course'''
     # p[0] = p[1] + " OR " + p[3]
     p[0] = courses.CourseDisjunction(p[1], p[3])
