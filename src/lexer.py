@@ -57,7 +57,7 @@ class RequisiteLexer(object):
     t_PAREN_OPEN = r'\('
     t_PAREN_CLOSE = r'\)'
 
-    t_COURSE_NUMBER = r'\d{3}[^\d/]?'
+    t_COURSE_NUMBER = r'\d{3}[\w\.]?'
     t_COURSE_SUBJECT = r'([A-Z]{3,4})|("[A-Z]{3,4}")'
 
     def t_error(self, t):
