@@ -1,1 +1,2 @@
-ply==3.11
+antlr4-tools==0.2.2
+install-jdk==1.1.0
