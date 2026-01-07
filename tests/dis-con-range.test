@@ -1,0 +1,5 @@
+(Subject "ANT" BETWEEN 100 and 199
+AND Subject "ANT" BETWEEN 200 and
+299) OR (Subject "ANT" BETWEEN 100
+and 199 AND Subject "ANT" BETWEEN
+200 and 299)
