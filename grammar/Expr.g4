@@ -1,7 +1,6 @@
 grammar Expr;		
 course_dependency : expression EOF ;
-expression :
-     | course_conjunction
+expression : course_conjunction
      | course_disjunction
      | course CONJUNCTION '(' expression ')'
      | course_conjunction CONJUNCTION '(' expression ')'
@@ -36,8 +35,8 @@ range_course : '\'' COURSE_SUBJECT '\'' RANGE_START RANGE_END
 
 CONJUNCTION: 'AND' ;
 DISJUNCTION: 'OR' ;
-RANGE_START : 'BETWEEN' [0-9][0-9][0-9] ;
-RANGE_END : 'and' [0-9][0-9][0-9] ;
+RANGE_START : 'BETWEEN ' [0-9][0-9][0-9] ;
+RANGE_END : 'and ' [0-9][0-9][0-9] ;
 COURSE_SUBJECT : [A-Z][A-Z][A-Z][A-Z]? ; 
 COURSE_NUMBER  : [0-9][0-9][0-9][a-zA-Z]? ;
 SUBJECT : 'Subject' -> skip ;
