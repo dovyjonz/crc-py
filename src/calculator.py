@@ -1,5 +1,8 @@
-from antlr4 import StdinStream, ParseTreeWalker, CommonTokenStream
 import sys
+from dataclasses import dataclass
+from enum import Enum
+
+from antlr4 import StdinStream, ParseTreeWalker, CommonTokenStream
 
 from parser.grammar.ExprLexer import ExprLexer
 from parser.grammar.ExprParser import ExprParser
@@ -7,82 +10,73 @@ from parser.grammar.ExprListener import ExprListener
 from parser.grammar.ExprVisitor import ExprVisitor
 
 
-class CourseDependencyListener(ExprListener):
+class Expression():
+    _repr: str
 
-    def enterCourse_dependency(self, ctx:  ExprParser.Course_dependencyContext):
-        print("entered course_dependency: %s" % ctx.getText())
+    def __str__(self):
+        return _repr
 
-    def exitCourse_dependency(self, ctx:  ExprParser.Course_dependencyContext):
-        print("exited course_dependency: %s" % ctx.getText())
-
-    def enterExpression(self, ctx:  ExprParser.Course_dependencyContext):
-        print("entered expression: %s" % ctx.getText())
-
-    def exitExpression(self, ctx: ExprParser.ExpressionContext):
-        print("exited expression: %s" % ctx.getText())
+@dataclass
+class CourseConjunction(Expression):
+    base: Course
+    conjunction: CourseConjunction | None
 
 
-    def enterCourse_conjunction(self, ctx: ExprParser.Course_conjunctionContext):
-        print("entered conjunction %s" % ctx.getText())
+@dataclass
+class CourseDisjunction(Expression):
+    base: Course
+    conjunction: CourseDisjunction | None
 
-    def exitCourse_conjunction(self, ctx: ExprParser.Course_conjunctionContext):
-        print("exited course_conjunction %s" % ctx.getText())
+class Course(Expression):
+    pass
 
+class SimpleCourse(Course):
+    base: SimpleCourse
+    adjoin: SimpleCourse | None
 
-# Enter a parse tree produced by ExprParser#course_disjunction.
-    def enterCourse_disjunction(self, ctx: ExprParser.Course_disjunctionContext):
-        print("entered course_disjunction:", ctx.getText())
+@dataclass
+class AtomicCourse(SimpleCourse):
+    subject: str
+    number: str
 
-# Exit a parse tree produced by ExprParser#course_disjunction.
-    def exitCourse_disjunction(self, ctx: ExprParser.Course_disjunctionContext):
-        print("exited course_disjunction:", ctx.getText())
-
-
-# Enter a parse tree produced by ExprParser#course.
-    def enterCourse(self, ctx: ExprParser.CourseContext):
-        print("entered course:", ctx.getText())
-
-# Exit a parse tree produced by ExprParser#course.
-    def exitCourse(self, ctx: ExprParser.CourseContext):
-        print("exited course:", ctx.getText())
-
-
-# Enter a parse tree produced by ExprParser#simple_course.
-    def enterSimple_course(self, ctx: ExprParser.Simple_courseContext):
-        print("entered simple_course:", ctx.getText())
-
-# Exit a parse tree produced by ExprParser#simple_course.
-    def exitSimple_course(self, ctx: ExprParser.Simple_courseContext):
-        print("exited simple_course:", ctx.getText())
+@dataclass
+class RangeCourse(Course):
+    subject: str
+    range_start: int
+    range_end: int
 
 
-# Enter a parse tree produced by ExprParser#atomic_course.
-    def enterAtomic_course(self, ctx: ExprParser.Atomic_courseContext):
-        print("entered atomic_course:", ctx.getText())
-
-# Exit a parse tree produced by ExprParser#atomic_course.
-    def exitAtomic_course(self, ctx: ExprParser.Atomic_courseContext):
-        print("exited atomic_course:", ctx.getText())
-
-
-# Enter a parse tree produced by ExprParser#range_course.
-    def enterRange_course(self, ctx: ExprParser.Range_courseContext):
-        print("entered range_course:", ctx.getText())
-
-# Exit a parse tree produced by ExprParser#range_course.
-    def exitRange_course(self, ctx: ExprParser.Range_courseContext):
-        print("exited range_course:", ctx.getText())
+class NodeType(Enum):
+    ATOMIC_COURSE = 1,
+    RANGE_COURSE = 2,
+    ADJOIN_COURSE = 3,
+    COURSE_CONJUNCTION = 4,
+    COURSE_DISJUNCTION = 5
 
 
-    def enterEveryRule(self, ctx:  ExprParser.Course_dependencyContext):
-        print("entered rule")
+class CourseDependencyVisitor(ExprVisitor):
+    stack: list = []
 
-    def exitEveryRule(self, ctx:  ExprParser.Course_dependencyContext):
-        print("exit rule")
+    def visitAtomic_course(self, ctx: ExprParser.Atomic_courseContext):
+        self.stack.append(AtomicCourse(str(ctx.COURSE_SUBJECT()), str(ctx.COURSE_NUMBER())))
+        print("-" * 20)
+        print(f"COURSE_SUBJECT: {ctx.COURSE_SUBJECT()}")
+        print(f"COURSE_NUMBER: {ctx.COURSE_NUMBER()}")
+        print("-" * 20)
 
-    def visitTerminal(self, ctx:  ExprParser.Course_dependencyContext):
-        print("visited terminal: %s" % ctx.getText())
-    
+    def visitRange_course(self, ctx: ExprParser.Range_courseContext):
+        #
+        subject = str(ctx.COURSE_SUBJECT())
+        range_start = str(ctx.RANGE_START()).split(" ")[-1]
+        range_end = str(ctx.RANGE_END()).split(" ")[-1]
+
+        print("-" * 20)
+        print(f"COURSE_SUBJECT: \"{subject}\"")
+        print(f"RANGE_START: \"{range_start}\"")
+        print(f"RANGE_END: \"{range_end}\"")
+        print("-" * 20)
+
+        self.stack.append(RangeCourse(subject, range_start, range_end))
 
 def main():
     input_stream = StdinStream()
@@ -97,15 +91,18 @@ def main():
 
     tree = parser.course_dependency()
 
-    print(tree)
+    # print(tree.toStringTree())
 
     if parser.getNumberOfSyntaxErrors() > 0:
         raise RuntimeError("Syntax error")
 
     # listener = CourseDependencyListener()
-    ParseTreeWalker.DEFAULT.walk(listener, tree)
-    # vinterp = ExprVisitor()
-    # vinterp.visit(tree)
+    
+    # ParseTreeWalker.DEFAULT.walk(listener, tree)
+
+    vinterp = CourseDependencyVisitor()
+    vinterp.visit(tree)
+    print(vinterp.stack)
 
     # printer = CourseDependencyListener()
     # walker = ParseTreeWalker()
