@@ -76,7 +76,7 @@ class CourseDependencyVisitor(ExprVisitor):
         print(f"RANGE_END: \"{range_end}\"")
         print("-" * 20)
 
-        self.stack.append(RangeCourse(subject, range_start, range_end))
+        self.stack.append(RangeCourse(subject, int(range_start), int(range_end)))
 
 def main():
     input_stream = StdinStream()
