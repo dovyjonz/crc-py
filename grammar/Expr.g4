@@ -1,46 +1,59 @@
-grammar Expr;		
-course_dependency : expression EOF ;
-expression : expression 'AND' expression
-        | expression 'OR' expression
-     // | course_conjunction
-     // | course_disjunction
-     // | course CONJUNCTION '(' expression ')'
-     // | course_conjunction CONJUNCTION '(' expression ')'
-     // | '(' expression ')' CONJUNCTION course_conjunction
-     // | course DISJUNCTION '(' expression ')'
-     // | course_disjunction DISJUNCTION '(' expression ')'
-     // | '(' expression ')' DISJUNCTION course_disjunction
-     | '(' expression ')'
-     | course
-     ;
+%import common.WS
+%import common.ESCAPED_STRING
 
 
-course_conjunction : course_conjunction CONJUNCTION course  
-                   | course CONJUNCTION course
-                   ;
+expression : expression CONJUNCTION expression
+        | expression DISJUNCTION expression
+        | "(" expression ")"
+        | course
 
-course_disjunction : course_disjunction DISJUNCTION course
-                   | course DISJUNCTION course
-                   ;
-
-course: range_course | simple_course ;
-
-simple_course : simple_course '/' atomic_course
-             | atomic_course
-             ;
-
-atomic_course  : COURSE_SUBJECT COURSE_NUMBER ;
-
-range_course : '\'' COURSE_SUBJECT '\'' RANGE_START RANGE_END
-            |  '"' COURSE_SUBJECT '"' RANGE_START RANGE_END 
-            ;
+// course_conjunction : course_conjunction CONJUNCTION course  
+//                    | course CONJUNCTION course
+//
+// course_disjunction : course_disjunction DISJUNCTION course
+//                    | course DISJUNCTION course
 
 
-CONJUNCTION: 'AND' ;
-DISJUNCTION: 'OR' ;
-RANGE_START : [\t\r\n ]* 'BETWEEN' [\t\r\n ]* [0-9][0-9][0-9] ;
-RANGE_END : [\t\r\n ]* 'and' [\t\r\n ]* [0-9][0-9][0-9] ;
-COURSE_SUBJECT : [A-Z][A-Z][A-Z][A-Z]? ; 
-COURSE_NUMBER  : [0-9][0-9][0-9][a-zA-Z]? ;
-SUBJECT : 'Subject' -> skip ;
-WHITESPACE : [\t\r\n ]+ -> skip ;
+course: (range_course | simple_course) COURSE_NAME* COURSE_ID? grade?
+
+simple_course : atomic_course "/" simple_course
+            | atomic_course
+
+range_course : "\"" COURSE_SUBJECT "\"" RANGE_START RANGE_END
+            | "'" COURSE_SUBJECT "'" RANGE_START RANGE_END
+
+atomic_course  : COURSE_SUBJECT COURSE_NUMBER
+
+grade: "(" LETTER SIGN? AND ABOVE ")"
+
+
+COURSE_SUBJECT : /[A-Z][A-Z][A-Z][A-Z]?/
+COURSE_NUMBER  : /[0-9][0-9][0-9][a-zA-Z]?/
+
+COURSE_NAME : /[A-Za-z][a-z]+:?/
+COURSE_ID : "(" /[0-9]*/ ")"
+
+// %ignore COURSE_NAME
+// %ignore COURSE_ID
+// %ignore GRADE
+
+SUBJECT : "Subject"
+RANGE_START : /[\t\r\n ]*/ "BETWEEN" /[\t\r\n ]*/ /[0-9][0-9][0-9]/ 
+RANGE_END : /[\t\r\n ]*/ "and" /[\t\r\n ]*/ /[0-9][0-9][0-9]/
+
+
+CONJUNCTION: "AND" 
+DISJUNCTION: "OR"
+
+LETTER: /[A-Z]/
+SIGN: "+" | "-"
+
+AND: "and"
+ABOVE: "above"
+
+// ALL: ("A".."Z" | "a".."z") /[a-z]*/
+%ignore WS
+%ignore SUBJECT
+// %ignore COURSE_ID
+// %ignore GRADE
+
