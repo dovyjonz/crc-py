@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 from dataclasses import dataclass
+from enum import Enum
 import re
 from lark import Lark, Transformer, Token
 
-GRAMMAR_FILE_PATH=r"grammar/Expr.g4"
+
+whitespace_p = re.compile(r'\s+')
+GRAMMAR_FILE_PATH = r"grammar/Expr.g4"
 
 with open(GRAMMAR_FILE_PATH, "r") as file:
     grammar = file.read()
@@ -13,7 +16,8 @@ parser = Lark(grammar, start="expression")
 # deps = 'MATH 162 AND PHYS 162 AND ENG 101 OR (HST 440/REL 440 AND PHIL 101 OR Subject "HST" BETWEEN 100 and 199 )'
 # deps = 'Subject "HST" BETWEEN 101 and 199 OR HST 100 History of Kazakhstan (172) (B- and above)'
 # deps = 'CSCI 235 Programming Languages (638) (C- and above) OR ECON 318 Applied Econometrics (6078) (C- and above) OR CSCI 344 Data Mining and Decision Support (1916) (C- and above) OR PETE 410 Introduction to Data Science and Machine Learning (8128) (C- and above) OR CSCI 447 Machine Learning: Theory and Practice (4828) (C- and above) OR (HST 440/REL 440 AND PHIL 101 AND Subject "HST" BETWEEN 100 and 199)'
-deps = 'Subject "HST" BETWEEN 100 and 499 (638) (C- and above) OR Subject "ANT" BETWEEN 100 and 499 OR Subject "SOC" BETWEEN 100 and 499 OR ANT 302/REL 301 (B+ and above)'
+# deps = 'Subject "HST" BETWEEN 100 and 499 (638) (C- and above) OR Subject "ANT" BETWEEN 100 and 499 OR Subject "SOC" BETWEEN 100 and 499 OR ANT 302/REL 301 (B+ and above)'
+deps = 'Subject "HST" BETWEEN 100 and 499 (638) (C- and above) OR Subject "ANT" BETWEEN 100 and 499 OR ANT 302/REL 301 (B+ and above)'
 
 # print("-" * 10)
 # print(f"Parsing course dependencies: \"{deps}\"")
@@ -29,6 +33,62 @@ deps = 'Subject "HST" BETWEEN 100 and 499 (638) (C- and above) OR Subject "ANT" 
 tree = parser.parse(deps)
 print(tree.pretty(" "))
 
+class GradeLetter(Enum):
+    UNKNOWN = -1
+    A = 95
+    A_MINUS = 90
+    B_PLUS = 85
+    B = 80
+    B_MINUS = 75
+    C_PLUS = 70
+    C = 65
+    C_MINUS = 60
+    D_PLUS = 55
+    D = 50
+    F = 0
+
+class AnsiEscapeCode:
+    RESET = 0
+
+    FOREGROUND_GREEN = 32
+    FOREGROUND_YELLOW = 33
+    FOREGROUND_BLUE = 34
+    FOREGROUND_MAGENTA = 35
+
+
+def ansi_str(code: AnsiEscapeCode, *args: list[AnsiEscapeCode]):
+    ret = f"\x1b[{code}m"
+    for i in args:
+        ret += f"\x1b[{i}m"
+
+    return ret
+
+@dataclass
+class Grade:
+    letter: GradeLetter
+
+    def plusify(self):
+        match self.letter:
+            case GradeLetter.B:
+                self.letter = GradeLetter.B_PLUS
+            case GradeLetter.C:
+                self.letter = GradeLetter.C_PLUS
+            case GradeLetter.D:
+                self.letter = GradeLetter.D_PLUS
+
+    def minusify(self):
+        match self.letter:
+            case GradeLetter.A:
+                self.letter = GradeLetter.A_MINUS
+            case GradeLetter.B:
+                self.letter = GradeLetter.B_MINUS
+            case GradeLetter.C:
+                self.letter = GradeLetter.C_MINUS
+            case GradeLetter.D:
+                self.letter = GradeLetter.D_MINUS
+
+
+
 @dataclass
 class AtomicCourse:
     subject: str
@@ -38,8 +98,14 @@ class AtomicCourse:
         hashstr = self.subject + "," + self.code
         return hash(hashstr)
 
-    # def __str__(self):
-    #     return f"{self.subject} {self.code}"
+    def __repr__(self):
+        ret = ansi_str(AnsiEscapeCode.RESET, AnsiEscapeCode.FOREGROUND_GREEN)
+        ret += self.subject
+        ret += " "
+        ret += ansi_str(AnsiEscapeCode.FOREGROUND_YELLOW)
+        ret += self.code
+        ret += ansi_str(AnsiEscapeCode.RESET)
+        return ret
 
 @dataclass
 class RangeCourse:
@@ -51,8 +117,23 @@ class RangeCourse:
         hashstr = self.subject + "," + str(self.start) + "," + str(self.end)
         return hash(hashstr)
 
-    # def __str__(self):
-    #     return f"{self.subject} {self.start}-{self.end}"
+    def __repr__(self):
+        ret = ansi_str(AnsiEscapeCode.RESET, AnsiEscapeCode.FOREGROUND_GREEN)
+        ret += self.subject
+
+        ret += " "
+
+        ret += ansi_str(AnsiEscapeCode.FOREGROUND_BLUE)
+        ret += str(self.start)
+
+        ret += ansi_str(AnsiEscapeCode.FOREGROUND_MAGENTA)
+        ret += "-"
+
+        ret += ansi_str(AnsiEscapeCode.FOREGROUND_BLUE)
+        ret += str(self.end)
+
+        ret += ansi_str(AnsiEscapeCode.RESET)
+        return f"{self.subject} {self.start}-{self.end}"
 
 @dataclass
 class AdjoinCourse:
@@ -60,18 +141,65 @@ class AdjoinCourse:
 
     def append(self, course: AtomicCourse) -> None:
         self.courses.add(course)
-    
+
     def add(self, courses: set[AtomicCourse]) -> None:
         self.courses.update(courses)
-    
+
     def merge(self, adjoin_course: AdjoinCourse) -> None:
         self.add(adjoin_course.courses)
 
+    def __repr__(self):
+        ret = ""
+        for course in self.courses:
+            ret += str(course)
+            ret += "/"
+        return ret[:-1]
+
+@dataclass
+class Course:
+    course: RangeCourse | AdjoinCourse
+
+
+@dataclass
+class CourseConjunction:
+    left: Course
+    right: Course
+
+
+@dataclass
+class CourseDisjunction:
+    left: Course
+    right: Course
 
 class CourseTransformer(Transformer):
     def grade(self, grade_tokens):
         print(f"grade: {grade_tokens}")
-        return grade_tokens
+
+        letter: GradeLetter = -1
+
+        match grade_tokens[0]:
+            case Token("LETTER", "A"):
+                letter = GradeLetter.A
+            case Token("LETTER", "B"):
+                letter = GradeLetter.B
+            case Token("LETTER", "C"):
+                letter = GradeLetter.C
+            case Token("LETTER", "D"):
+                letter = GradeLetter.D
+            case Token("LETTER", "F"):
+                letter = GradeLetter.F
+            case _:
+                return None
+
+        grade = Grade(letter)
+
+        match grade_tokens[1]:
+            case Token("SIGN", "+"):
+                grade.plusify()
+
+            case Token("SIGN", "-"):
+                grade.minusify()
+        return grade
 
     def atomic_course(self, course):
         # print(f"atomic_course: {course}")
@@ -84,7 +212,6 @@ class CourseTransformer(Transformer):
     def range_course(self, course):
         # print(f"range_course: {course}")
         range_course = RangeCourse("", 0, 0)
-        whitespace_p = re.compile(r'\s+')
 
         match course:
             case [Token('COURSE_SUBJECT', subject), Token('RANGE_START', start), Token('RANGE_END', end)]:
@@ -118,8 +245,27 @@ class CourseTransformer(Transformer):
         return adjoin_course
 
     # TODO: Add grade handling
-    def course(self, course_p:list[AdjoinCourse | Token]):
-        return course_p
+    def course(self, course_p: list[AdjoinCourse | Token]) -> Course:
+        filtered_course = list(filter(lambda x: type(x) is not Grade, course_p))
+        course = Course(filtered_course[0])
+
+        print(f"\ncourse: \n {course_p} \n ->\n {course}\n")
+        return course
+
+    def expression(self, expr):
+        print(f"expression: {expr} ", end="")
+
+        match expr:
+            case [singleton]:
+                print(f"-> {singleton}")
+                return singleton
+            case [Course(left), Token('DISJUNCTION', 'OR'), Course(right)]:
+                course_disjunction = CourseDisjunction(Course(left), Course(right))
+                print(f"-> {course_disjunction}")
+                return course_disjunction
+            case _:
+                print(f"-> {expr}")
+                return expr
 
 
 transformer = CourseTransformer()
