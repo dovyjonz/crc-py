@@ -297,18 +297,19 @@ class CourseTransformer(Transformer):
         return course
 
     def expression(self, expr):
-        print(f"expression: {expr} ", end="")
+        print(f"expression:\n {expr}")
+        print(" ->\n ", end="")
 
         match expr:
             case [singleton]:
-                print(f"-> {singleton}")
+                print(singleton, "\n")
                 return singleton
             case [Course(left), Token('DISJUNCTION', 'OR'), Course(right)]:
                 course_disjunction = CourseDisjunction(Course(left), Course(right))
-                print(f"-> {course_disjunction}")
+                print(course_disjunction, "\n")
                 return course_disjunction
             case _:
-                print(f"-> {expr}")
+                print(expr, "\n")
                 return expr
 
 
