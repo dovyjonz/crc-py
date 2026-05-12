@@ -50,10 +50,19 @@ class GradeLetter(Enum):
 class AnsiEscapeCode:
     RESET = 0
 
+    ITALIC = 3
+
     FOREGROUND_GREEN = 32
     FOREGROUND_YELLOW = 33
     FOREGROUND_BLUE = 34
     FOREGROUND_MAGENTA = 35
+    FOREGROUND_CYAN = 36
+
+
+    FOREGROUND_BRIGHT_RED = 91
+    FOREGROUND_BRIGHT_BLUE = 94
+    FOREGROUND_BRIGHT_MAGENTA = 95
+
 
 
 def ansi_str(code: AnsiEscapeCode, *args: list[AnsiEscapeCode]):
@@ -133,7 +142,7 @@ class RangeCourse:
         ret += str(self.end)
 
         ret += ansi_str(AnsiEscapeCode.RESET)
-        return f"{self.subject} {self.start}-{self.end}"
+        return ret
 
 @dataclass
 class AdjoinCourse:
@@ -155,9 +164,13 @@ class AdjoinCourse:
             ret += "/"
         return ret[:-1]
 
+
 @dataclass
 class Course:
     course: RangeCourse | AdjoinCourse
+
+    def __repr__(self) -> str:
+        return repr(self.course)
 
 
 @dataclass
@@ -165,11 +178,42 @@ class CourseConjunction:
     left: Course
     right: Course
 
+    def __repr__(self) -> str:
+        ret = ansi_str(AnsiEscapeCode.RESET)
+        ret += "("
+        ret += str(self.left)
+        ret += " "
+        ret += ansi_str(AnsiEscapeCode.ITALIC, AnsiEscapeCode.FOREGROUND_BRIGHT_RED)
+        ret += "AND"
+        ret += ansi_str(AnsiEscapeCode.RESET)
+        ret += " "
+        ret += str(self.right)
+        ret += ")"
+
+        return ret
+
 
 @dataclass
 class CourseDisjunction:
     left: Course
     right: Course
+
+    def __repr__(self) -> str:
+        ret = ansi_str(AnsiEscapeCode.RESET)
+        ret += "("
+        ret += str(self.left)
+        ret += " "
+        ret += ansi_str(AnsiEscapeCode.ITALIC, AnsiEscapeCode.FOREGROUND_BRIGHT_MAGENTA)
+        ret += "OR"
+        ret += ansi_str(AnsiEscapeCode.RESET)
+        ret += " "
+        ret += str(self.right)
+        ret += ")"
+
+        return ret
+
+
+
 
 class CourseTransformer(Transformer):
     def grade(self, grade_tokens):
