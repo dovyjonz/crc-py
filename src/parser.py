@@ -17,7 +17,7 @@ parser = Lark(grammar, start="expression")
 # deps = 'Subject "HST" BETWEEN 101 and 199 OR HST 100 History of Kazakhstan (172) (B- and above)'
 # deps = 'CSCI 235 Programming Languages (638) (C- and above) OR ECON 318 Applied Econometrics (6078) (C- and above) OR CSCI 344 Data Mining and Decision Support (1916) (C- and above) OR PETE 410 Introduction to Data Science and Machine Learning (8128) (C- and above) OR CSCI 447 Machine Learning: Theory and Practice (4828) (C- and above) OR (HST 440/REL 440 AND PHIL 101 AND Subject "HST" BETWEEN 100 and 199)'
 # deps = 'Subject "HST" BETWEEN 100 and 499 (638) (C- and above) OR Subject "ANT" BETWEEN 100 and 499 OR Subject "SOC" BETWEEN 100 and 499 OR ANT 302/REL 301 (B+ and above)'
-deps = 'Subject "HST" BETWEEN 100 and 499 (638) (C- and above) OR Subject "ANT" BETWEEN 100 and 499 OR ANT 302/REL 301 (B+ and above)'
+deps = 'Subject "HST" BETWEEN 100 and 499 (638) (C- and above) OR Subject "ANT" BETWEEN 100 and 499 OR ANT 302/REL 301 (B+ and above) OR Subject "MATH" BETWEEN 100 and 499 OR ANT 302/REL 301 (B+ and above)'
 
 # print("-" * 10)
 # print(f"Parsing course dependencies: \"{deps}\"")
@@ -304,8 +304,12 @@ class CourseTransformer(Transformer):
             case [singleton]:
                 print(singleton, "\n")
                 return singleton
-            case [Course(left), Token('DISJUNCTION', 'OR'), Course(right)]:
-                course_disjunction = CourseDisjunction(Course(left), Course(right))
+            case [Course(_) as left_course, Token('DISJUNCTION', 'OR'), Course(_) as right_course]:
+                course_disjunction = CourseDisjunction(left_course, right_course)
+                print(course_disjunction, "\n")
+                return course_disjunction
+            case [CourseDisjunction(_, _) as disjunction, Token('DISJUNCTION', 'OR'), Course(_) as course] :
+                course_disjunction = CourseDisjunction(disjunction, course)
                 print(course_disjunction, "\n")
                 return course_disjunction
             case _:
