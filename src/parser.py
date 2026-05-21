@@ -1,23 +1,18 @@
 #!/usr/bin/env python3
 from dataclasses import dataclass
-from enum import Enum
 import re
-from lark import Lark, Transformer, Token
+from lark import Lark, Transformer, Token, ParseTree
+from enum import Enum
 
+from ansi import AnsiEscapeCode, ansi_str
+from courses import GradeLetter, AtomicCourse, RangeCourse, Course, CourseConjunction, CourseDisjunction, AdjoinCourse, Grade
 
 whitespace_p = re.compile(r'\s+')
-GRAMMAR_FILE_PATH = r"grammar/Expr.g4"
-
-with open(GRAMMAR_FILE_PATH, "r") as file:
-    grammar = file.read()
-
-parser = Lark(grammar, start="expression")
 
 # deps = 'MATH 162 AND PHYS 162 AND ENG 101 OR (HST 440/REL 440 AND PHIL 101 OR Subject "HST" BETWEEN 100 and 199 )'
 # deps = 'Subject "HST" BETWEEN 101 and 199 OR HST 100 History of Kazakhstan (172) (B- and above)'
-# deps = 'CSCI 235 Programming Languages (638) (C- and above) OR ECON 318 Applied Econometrics (6078) (C- and above) OR CSCI 344 Data Mining and Decision Support (1916) (C- and above) OR PETE 410 Introduction to Data Science and Machine Learning (8128) (C- and above) OR CSCI 447 Machine Learning: Theory and Practice (4828) (C- and above) OR (HST 440/REL 440 AND PHIL 101 AND Subject "HST" BETWEEN 100 and 199)'
 # deps = 'Subject "HST" BETWEEN 100 and 499 (638) (C- and above) OR Subject "ANT" BETWEEN 100 and 499 OR Subject "SOC" BETWEEN 100 and 499 OR ANT 302/REL 301 (B+ and above)'
-deps = 'Subject "HST" BETWEEN 100 and 499 (638) (C- and above) OR Subject "ANT" BETWEEN 100 and 499 OR ANT 302/REL 301 (B+ and above) OR Subject "MATH" BETWEEN 100 and 499 OR ANT 302/REL 301 (B+ and above)'
+# deps = 'Subject "HST" BETWEEN 100 and 499 (638) (C- and above) AND HST 281 OR Subject "ANT" BETWEEN 100 and 499 OR MATH 228A AND CSCI 222L OR KEK 231Q/PZDC 223B'
 
 # print("-" * 10)
 # print(f"Parsing course dependencies: \"{deps}\"")
@@ -29,188 +24,6 @@ deps = 'Subject "HST" BETWEEN 100 and 499 (638) (C- and above) OR Subject "ANT" 
 # 299) OR (Subject "ANT" BETWEEN 100
 # and 199 AND Subject "ANT" BETWEEN
 # 200 and 299)'''
-
-
-class GradeLetter(Enum):
-    UNKNOWN = -1
-    A = 95
-    A_MINUS = 90
-    B_PLUS = 85
-    B = 80
-    B_MINUS = 75
-    C_PLUS = 70
-    C = 65
-    C_MINUS = 60
-    D_PLUS = 55
-    D = 50
-    F = 0
-
-class AnsiEscapeCode:
-    RESET = 0
-
-    ITALIC = 3
-
-    FOREGROUND_GREEN = 32
-    FOREGROUND_YELLOW = 33
-    FOREGROUND_BLUE = 34
-    FOREGROUND_MAGENTA = 35
-    FOREGROUND_CYAN = 36
-
-
-    FOREGROUND_BRIGHT_RED = 91
-    FOREGROUND_BRIGHT_BLUE = 94
-    FOREGROUND_BRIGHT_MAGENTA = 95
-
-
-
-def ansi_str(code: AnsiEscapeCode, *args: list[AnsiEscapeCode]):
-    ret = f"\x1b[{code}m"
-    for i in args:
-        ret += f"\x1b[{i}m"
-
-    return ret
-
-@dataclass
-class Grade:
-    letter: GradeLetter
-
-    def plusify(self):
-        match self.letter:
-            case GradeLetter.B:
-                self.letter = GradeLetter.B_PLUS
-            case GradeLetter.C:
-                self.letter = GradeLetter.C_PLUS
-            case GradeLetter.D:
-                self.letter = GradeLetter.D_PLUS
-
-    def minusify(self):
-        match self.letter:
-            case GradeLetter.A:
-                self.letter = GradeLetter.A_MINUS
-            case GradeLetter.B:
-                self.letter = GradeLetter.B_MINUS
-            case GradeLetter.C:
-                self.letter = GradeLetter.C_MINUS
-            case GradeLetter.D:
-                self.letter = GradeLetter.D_MINUS
-
-
-
-@dataclass
-class AtomicCourse:
-    subject: str
-    code: str
-
-    def __hash__(self):
-        hashstr = self.subject + "," + self.code
-        return hash(hashstr)
-
-    def __repr__(self):
-        ret = ansi_str(AnsiEscapeCode.RESET, AnsiEscapeCode.FOREGROUND_GREEN)
-        ret += self.subject
-        ret += " "
-        ret += ansi_str(AnsiEscapeCode.FOREGROUND_YELLOW)
-        ret += self.code
-        ret += ansi_str(AnsiEscapeCode.RESET)
-        return ret
-
-@dataclass
-class RangeCourse:
-    subject: str
-    start: int
-    end: int
-
-    def __hash__(self):
-        hashstr = self.subject + "," + str(self.start) + "," + str(self.end)
-        return hash(hashstr)
-
-    def __repr__(self):
-        ret = ansi_str(AnsiEscapeCode.RESET, AnsiEscapeCode.FOREGROUND_GREEN)
-        ret += self.subject
-
-        ret += " "
-
-        ret += ansi_str(AnsiEscapeCode.FOREGROUND_BLUE)
-        ret += str(self.start)
-
-        ret += ansi_str(AnsiEscapeCode.FOREGROUND_MAGENTA)
-        ret += "-"
-
-        ret += ansi_str(AnsiEscapeCode.FOREGROUND_BLUE)
-        ret += str(self.end)
-
-        ret += ansi_str(AnsiEscapeCode.RESET)
-        return ret
-
-@dataclass
-class AdjoinCourse:
-    courses: set[AtomicCourse]
-
-    def append(self, course: AtomicCourse) -> None:
-        self.courses.add(course)
-
-    def add(self, courses: set[AtomicCourse]) -> None:
-        self.courses.update(courses)
-
-    def merge(self, adjoin_course: AdjoinCourse) -> None:
-        self.add(adjoin_course.courses)
-
-    def __repr__(self):
-        ret = ""
-        for course in self.courses:
-            ret += str(course)
-            ret += "/"
-        return ret[:-1]
-
-
-@dataclass
-class Course:
-    course: RangeCourse | AdjoinCourse
-
-    def __repr__(self) -> str:
-        return repr(self.course)
-
-
-@dataclass
-class CourseConjunction:
-    left: Course
-    right: Course
-
-    def __repr__(self) -> str:
-        ret = ansi_str(AnsiEscapeCode.RESET)
-        ret += "("
-        ret += str(self.left)
-        ret += " "
-        ret += ansi_str(AnsiEscapeCode.ITALIC, AnsiEscapeCode.FOREGROUND_BRIGHT_RED)
-        ret += "AND"
-        ret += ansi_str(AnsiEscapeCode.RESET)
-        ret += " "
-        ret += str(self.right)
-        ret += ")"
-
-        return ret
-
-
-@dataclass
-class CourseDisjunction:
-    left: Course
-    right: Course
-
-    def __repr__(self) -> str:
-        ret = ansi_str(AnsiEscapeCode.RESET)
-        ret += "("
-        ret += str(self.left)
-        ret += " "
-        ret += ansi_str(AnsiEscapeCode.ITALIC, AnsiEscapeCode.FOREGROUND_BRIGHT_MAGENTA)
-        ret += "OR"
-        ret += ansi_str(AnsiEscapeCode.RESET)
-        ret += " "
-        ret += str(self.right)
-        ret += ")"
-
-        return ret
-
-
 
 
 class CourseTransformer(Transformer):
@@ -329,7 +142,24 @@ class CourseTransformer(Transformer):
                 return expr
 
 
+class Parser:
+    parser: Lark
+
+    def __init__(self, filepath):
+        with open(filepath, "r") as file:
+            grammar = file.read()
+
+        self.parser = Lark(grammar, start="expression")
+
+    def parse(self, expr: str) -> ParseTree:
+        return self.parser.parse(expr)
+
+
 def main() -> None:
+    grammar_filepath = r"grammar/Expr.g4"
+    deps = 'CSCI 235 OR ECON 318 OR CSCI 344 OR PETE 410 OR CSCI 447 OR (HST 440/REL 440 AND PHIL 101 AND Subject "HST" BETWEEN 100 and 199)'
+
+    parser = Parser(filepath=grammar_filepath)
     tree = parser.parse(deps)
     print(tree.pretty(" "))
 
