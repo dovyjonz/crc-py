@@ -30,8 +30,6 @@ deps = 'Subject "HST" BETWEEN 100 and 499 (638) (C- and above) OR Subject "ANT" 
 # and 199 AND Subject "ANT" BETWEEN
 # 200 and 299)'''
 
-tree = parser.parse(deps)
-print(tree.pretty(" "))
 
 class GradeLetter(Enum):
     UNKNOWN = -1
@@ -304,18 +302,41 @@ class CourseTransformer(Transformer):
             case [singleton]:
                 print(singleton, "\n")
                 return singleton
+
             case [Course(_) as left_course, Token('DISJUNCTION', 'OR'), Course(_) as right_course]:
                 course_disjunction = CourseDisjunction(left_course, right_course)
                 print(course_disjunction, "\n")
                 return course_disjunction
-            case [CourseDisjunction(_, _) as disjunction, Token('DISJUNCTION', 'OR'), Course(_) as course] :
+            case [CourseDisjunction(_, _) as disjunction, Token('DISJUNCTION', 'OR'), Course(_) as course] | [CourseDisjunction(_, _) as disjunction, Token('DISJUNCTION', 'OR'), CourseConjunction(_, _) as course] :
                 course_disjunction = CourseDisjunction(disjunction, course)
                 print(course_disjunction, "\n")
                 return course_disjunction
+            case [CourseConjunction(_, _) as conjunction, Token('DISJUNCTION', 'OR'), Course(_) as course] :
+                course_disjunction = CourseDisjunction(conjunction, course)
+                print(course_disjunction, "\n")
+                return course_disjunction
+
+            case [Course(_) as left_course, Token('CONJUNCTION', _), Course(_) as right_course] | [Course(_) as left_course, Token('CONJUNCTION', _), CourseDisjunction(_, _) as right_course] | [CourseDisjunction(_, _) as left_course, Token('CONJUNCTION', _), CourseDisjunction(_, _) as right_course]:
+                course_conjunction = CourseConjunction(left_course, right_course)
+                print(course_conjunction, "\n")
+                return course_conjunction
+            case [CourseConjunction(_, _) as conjunction, Token('CONJUNCTION', _), Course(_) as course] | [CourseConjunction(_, _) as conjunction, Token('CONJUNCTION', _), CourseConjunction(_, _) as course] | [Course(_) as conjunction, Token('CONJUNCTION', _), CourseConjunction(_, _) as course]:
+                course_conjunction = CourseConjunction(conjunction, course)
+                print(course_conjunction, "\n")
+                return course_conjunction
             case _:
-                print(expr, "\n")
+                print(expr, "(noop)", "\n")
                 return expr
 
 
-transformer = CourseTransformer()
-transformer.transform(tree)
+def main() -> None:
+    tree = parser.parse(deps)
+    print(tree.pretty(" "))
+
+    transformer = CourseTransformer()
+    transformer.transform(tree)
+    print(f"Initial deps: {deps}")
+
+
+if __name__ == "__main__":
+    main()
