@@ -154,19 +154,10 @@ class Parser:
     def parse(self, expr: str) -> ParseTree:
         return self.parser.parse(expr)
 
+    def transform(self, expr: str, transformer=None):
+        if transformer is None:
+            transformer = CourseTransformer()
 
-def main() -> None:
-    grammar_filepath = r"grammar/Expr.g4"
-    deps = 'CSCI 235 OR ECON 318 OR CSCI 344 OR PETE 410 OR CSCI 447 OR (HST 440/REL 440 AND PHIL 101 AND Subject "HST" BETWEEN 100 and 199)'
+        tree = self.parse(expr)
+        return transformer.transform(tree)
 
-    parser = Parser(filepath=grammar_filepath)
-    tree = parser.parse(deps)
-    print(tree.pretty(" "))
-
-    transformer = CourseTransformer()
-    transformer.transform(tree)
-    print(f"Initial deps: {deps}")
-
-
-if __name__ == "__main__":
-    main()
