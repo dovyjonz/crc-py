@@ -51,6 +51,9 @@ class AtomicCourse:
     subject: str
     code: str
 
+    def _code(self) -> str:
+        return f"{self.subject} {self.code}"
+
     def __hash__(self):
         hashstr = self.subject + "," + self.code
         return hash(hashstr)
@@ -70,6 +73,9 @@ class RangeCourse:
     subject: str
     start: int
     end: int
+
+    def _code(self) -> str:
+        return f"{self.subject} {self.start}-{self.end}"
 
     def __hash__(self):
         hashstr = self.subject + "," + str(self.start) + "," + str(self.end)
@@ -95,6 +101,7 @@ class RangeCourse:
 
 
 
+
 @dataclass
 class AdjoinCourse:
     courses: set[AtomicCourse]
@@ -108,6 +115,13 @@ class AdjoinCourse:
     def merge(self, adjoin_course: AdjoinCourse) -> None:
         self.add(adjoin_course.courses)
 
+    def _code(self) -> str:
+        ret = ""
+        for course in self.courses:
+            ret += course._code()
+            ret += "/"
+        return ret[:-1]
+
     def __repr__(self):
         ret = ""
         for course in self.courses:
@@ -120,6 +134,9 @@ class AdjoinCourse:
 @dataclass
 class Course:
     course: RangeCourse | AdjoinCourse
+
+    def code(self):
+        return self.course._code()
 
     def __repr__(self) -> str:
         return repr(self.course)
