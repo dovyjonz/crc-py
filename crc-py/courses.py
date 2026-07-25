@@ -5,6 +5,9 @@ from ansi import AnsiEscapeCode, ansi_str
 
 class GradeLetter(Enum):
     UNKNOWN = -1
+
+    P = 100
+
     A = 95
     A_MINUS = 90
     B_PLUS = 85
