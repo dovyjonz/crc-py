@@ -131,23 +131,23 @@ class CourseTransformer(Transformer):
                 if self.debug:
                     print(course_disjunction, "\n")
                 return course_disjunction
-            case [CourseDisjunction(_, _) as disjunction, Token('DISJUNCTION', 'OR'), Course(_) as course] | [CourseDisjunction(_, _) as disjunction, Token('DISJUNCTION', 'OR'), CourseConjunction(_, _) as course] :
+            case [CourseDisjunction(_, _) as disjunction, Token('DISJUNCTION', 'OR'), Course(_) as course] | [CourseDisjunction(_, _) as disjunction, Token('DISJUNCTION', 'OR'), CourseConjunction(_, _) as course] | [CourseConjunction(_, _) as disjunction, Token('DISJUNCTION', 'OR'), CourseConjunction(_, _) as course]:
                 course_disjunction = CourseDisjunction(disjunction, course)
                 if self.debug:
                     print(course_disjunction, "\n")
                 return course_disjunction
-            case [CourseConjunction(_, _) as conjunction, Token('DISJUNCTION', 'OR'), Course(_) as course] :
+            case [CourseConjunction(_, _) as conjunction, Token('DISJUNCTION', 'OR'), Course(_) as course] | [Course(_) as course, Token('DISJUNCTION', 'OR'),  CourseConjunction(_, _) as conjunction] :
                 course_disjunction = CourseDisjunction(conjunction, course)
                 if self.debug:
                     print(course_disjunction, "\n")
                 return course_disjunction
 
-            case [Course(_) as left_course, Token('CONJUNCTION', _), Course(_) as right_course] | [Course(_) as left_course, Token('CONJUNCTION', _), CourseDisjunction(_, _) as right_course] | [CourseDisjunction(_, _) as left_course, Token('CONJUNCTION', _), CourseDisjunction(_, _) as right_course]:
+            case [Course(_) as left_course, Token('CONJUNCTION', _), Course(_) as right_course] | [Course(_) as left_course, Token('CONJUNCTION', _), CourseDisjunction(_, _) as right_course] | [CourseDisjunction(_, _) as left_course, Token('CONJUNCTION', _), CourseDisjunction(_, _) as right_course] | [CourseDisjunction(_, _) as left_course, Token('CONJUNCTION', _), Course(_) as right_course]:
                 course_conjunction = CourseConjunction(left_course, right_course)
                 if self.debug:
                     print(course_conjunction, "\n")
                 return course_conjunction
-            case [CourseConjunction(_, _) as conjunction, Token('CONJUNCTION', _), Course(_) as course] | [CourseConjunction(_, _) as conjunction, Token('CONJUNCTION', _), CourseConjunction(_, _) as course] | [Course(_) as conjunction, Token('CONJUNCTION', _), CourseConjunction(_, _) as course]:
+            case [CourseConjunction(_, _) as conjunction, Token('CONJUNCTION', _), Course(_) as course] | [CourseConjunction(_, _) as conjunction, Token('CONJUNCTION', _), CourseConjunction(_, _) as course] | [Course(_) as conjunction, Token('CONJUNCTION', _), CourseConjunction(_, _) as course] | [CourseConjunction(_, _) as conjunction, Token('CONJUNCTION', _), CourseDisjunction(_, _) as course]:
                 course_conjunction = CourseConjunction(conjunction, course)
                 if self.debug:
                     print(course_conjunction, "\n")
