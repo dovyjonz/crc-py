@@ -53,6 +53,9 @@ class CourseTransformer(Transformer):
                 return None
 
         grade = Grade(letter)
+        
+        if len(grade_tokens) == 1:
+            return grade
 
         match grade_tokens[1]:
             case Token("SIGN", "+"):
