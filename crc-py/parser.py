@@ -27,8 +27,14 @@ whitespace_p = re.compile(r'\s+')
 
 
 class CourseTransformer(Transformer):
+    debug = False
+
+    def set_debug(self, val: bool):
+        self.debug = val
+
     def grade(self, grade_tokens):
-        print(f"grade: {grade_tokens}")
+        if self.debug:
+            print(f"grade: {grade_tokens}")
 
         letter: GradeLetter = -1
 
@@ -75,8 +81,8 @@ class CourseTransformer(Transformer):
                 range_course = RangeCourse(subject, start_int, end_int)
             case _:
                 raise RuntimeError(f"Failed to match range_course: {course}")
-
-        print(f"range_course: {course} -> {range_course}")
+        if self.debug:
+            print(f"range_course: {course} -> {range_course}")
         return range_course
 
     def simple_course(self, course) -> AdjoinCourse:
@@ -95,8 +101,9 @@ class CourseTransformer(Transformer):
                 adjoin_course.merge(self.simple_course(tail))
             case _:
                 raise RuntimeError(f"Failed to match simple_course: {course}")
-
-        print(f"simple_course: {course} -> {adjoin_course}")
+      
+        if self.debug:
+            print(f"simple_course: {course} -> {adjoin_course}")
         return adjoin_course
 
     # TODO: Add grade handling
@@ -104,48 +111,60 @@ class CourseTransformer(Transformer):
         filtered_course = list(filter(lambda x: type(x) is not Grade, course_p))
         course = Course(filtered_course[0])
 
-        print(f"\ncourse: \n {course_p} \n ->\n {course}\n")
+        if self.debug:
+            print(f"\ncourse: \n {course_p} \n ->\n {course}\n")
         return course
 
     def expression(self, expr):
-        print(f"expression:\n {expr}")
-        print(" ->\n ", end="")
+        if self.debug:
+            print(f"expression:\n {expr}")
+            print(" ->\n ", end="")
 
         match expr:
             case [singleton]:
-                print(singleton, "\n")
+                if self.debug:
+                    print(singleton, "\n")
                 return singleton
 
             case [Course(_) as left_course, Token('DISJUNCTION', 'OR'), Course(_) as right_course]:
                 course_disjunction = CourseDisjunction(left_course, right_course)
-                print(course_disjunction, "\n")
+                if self.debug:
+                    print(course_disjunction, "\n")
                 return course_disjunction
             case [CourseDisjunction(_, _) as disjunction, Token('DISJUNCTION', 'OR'), Course(_) as course] | [CourseDisjunction(_, _) as disjunction, Token('DISJUNCTION', 'OR'), CourseConjunction(_, _) as course] :
                 course_disjunction = CourseDisjunction(disjunction, course)
-                print(course_disjunction, "\n")
+                if self.debug:
+                    print(course_disjunction, "\n")
                 return course_disjunction
             case [CourseConjunction(_, _) as conjunction, Token('DISJUNCTION', 'OR'), Course(_) as course] :
                 course_disjunction = CourseDisjunction(conjunction, course)
-                print(course_disjunction, "\n")
+                if self.debug:
+                    print(course_disjunction, "\n")
                 return course_disjunction
 
             case [Course(_) as left_course, Token('CONJUNCTION', _), Course(_) as right_course] | [Course(_) as left_course, Token('CONJUNCTION', _), CourseDisjunction(_, _) as right_course] | [CourseDisjunction(_, _) as left_course, Token('CONJUNCTION', _), CourseDisjunction(_, _) as right_course]:
                 course_conjunction = CourseConjunction(left_course, right_course)
-                print(course_conjunction, "\n")
+                if self.debug:
+                    print(course_conjunction, "\n")
                 return course_conjunction
             case [CourseConjunction(_, _) as conjunction, Token('CONJUNCTION', _), Course(_) as course] | [CourseConjunction(_, _) as conjunction, Token('CONJUNCTION', _), CourseConjunction(_, _) as course] | [Course(_) as conjunction, Token('CONJUNCTION', _), CourseConjunction(_, _) as course]:
                 course_conjunction = CourseConjunction(conjunction, course)
-                print(course_conjunction, "\n")
+                if self.debug:
+                    print(course_conjunction, "\n")
                 return course_conjunction
             case _:
+                if self.debug:
+                    raise RuntimeError(f"Failed to match expression: [{expr}]")
                 print(expr, "(noop)", "\n")
                 return expr
 
 
 class Parser:
+    debug: bool
     parser: Lark
 
-    def __init__(self, filepath):
+    def __init__(self, filepath, debug: bool = False):
+        self.debug = debug
         with open(filepath, "r") as file:
             grammar = file.read()
 
@@ -157,6 +176,7 @@ class Parser:
     def transform(self, expr: str, transformer=None):
         if transformer is None:
             transformer = CourseTransformer()
+            transformer.set_debug(self.debug)
 
         tree = self.parse(expr)
         return transformer.transform(tree)
