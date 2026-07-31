@@ -1,5 +1,4 @@
-from parser import Parser, Course, CourseConjunction, CourseDisjunction
-
+from parser import Parser, Course, CourseConjunction, CourseDisjunction, AdjoinCourse, AtomicCourse
 from typing import Tuple
 import json
 
@@ -17,6 +16,12 @@ class AdjacencyList:
     def add_entry_prereq(self, course: str, prerequisites: CourseDependency | None):
         self.hmap[course] = prerequisites
 
+    def lookup(self, course: Course) -> CourseDependency | None:
+        if course.code() in self.hmap:
+            return self.hmap[course.code()]
+
+        return None
+
     def __repr__(self) -> str:
         ret = "[AdjacencyList] {"
         for key in self.hmap:
@@ -24,6 +29,8 @@ class AdjacencyList:
 
         ret += "}"
         return ret
+
+
 
 
 def possible_path(expression: Course | CourseConjunction | CourseDisjunction) -> list[Course]:
@@ -41,6 +48,21 @@ def possible_path(expression: Course | CourseConjunction | CourseDisjunction) ->
             yield from possible_path(left) 
             yield from possible_path(right)
 
+def possible_paths(dependencies: AdjacencyList, course: Course) -> list[CourseDependency]:
+    dep = dependencies.lookup(course)
+    match dep:
+        case None:
+            yield []
+        case Course(_):
+            for path in possible_paths(dependencies, dep):
+                yield [dep] + path
+        case _:
+            for course_deps in possible_path(dep):
+                for crs in course_deps:
+                    # breakpoint()
+                    for path in possible_paths(dependencies, crs):
+                        yield [crs] + path
+
 
 def show(code, sep, parser, deps):
     print(f"{code} {sep} {parser.transform(deps)}")
@@ -52,20 +74,6 @@ def main() -> None:
     # deps = 'FRE 201 Intermediate French I (C- and above)'
 
     parser = Parser(filepath=grammar_filepath)
-    # tree = parser.parse(deps)
-    # print(tree.pretty(" "))
-
-    # transformer = CourseTransformer()
-    # transformer.transform(tree)
-    
-    # course_dep = parser.transform(deps)
-    # print(course_dep)
-
-    # path = possible_path(course_dependency)
-    # print(path)
-    # for pc in path:
-    #     print(path)
-    # print(f"Initial deps: {deps}")
 
     db = AdjacencyList()
 
@@ -88,12 +96,15 @@ def main() -> None:
             else:
                 db.add_entry_prereq(course_code.code(), None)
 
-    breakpoint()           
             # if coreqs is not None:
             #     show(code, "~>", parser, coreqs)
 
             # if antireqs is not None:
-                # show(code, "!>", parser, antireqs)
+                # show(code, "!>
+    course = Course(AdjoinCourse({AtomicCourse("MATH", "425")}))
+    # breakpoint()
+    for path in possible_paths(db, course):
+        print(f"[Trans closure] {course}: {path}")
 
 
 if __name__ == "__main__":
