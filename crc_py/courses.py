@@ -115,6 +115,8 @@ class AdjoinCourse:
     def merge(self, adjoin_course: AdjoinCourse) -> None:
         self.add(adjoin_course.courses)
 
+        
+
     def _code(self) -> str:
         ret = ""
         for course in self.courses:
@@ -134,6 +136,12 @@ class AdjoinCourse:
 @dataclass
 class Course:
     course: RangeCourse | AdjoinCourse
+
+
+    @staticmethod
+    def new_atomic(subject: str, code: str) -> Course:
+        atomic_course = AtomicCourse(subject, code)
+        return Course(AdjoinCourse({atomic_course}))
 
     def code(self):
         return self.course._code()
