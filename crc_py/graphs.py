@@ -31,37 +31,35 @@ class AdjacencyList:
         return ret
 
 
-
-
 def possible_path(expression: Course | CourseConjunction | CourseDisjunction) -> list[Course]:
     match expression:
         case Course(_) as course:
             yield [course]
         case CourseConjunction(left=left, right=right):
-            lpath = possible_path(left)
-            rpath = possible_path(right)
+            lpath = list(possible_path(left))
+            rpath = list(possible_path(right))
             for left in lpath:
                 for right in rpath:
                     yield left + right
 
         case CourseDisjunction(left=left, right=right):
-            yield from possible_path(left) 
+            yield from possible_path(left)
             yield from possible_path(right)
 
-def possible_paths(dependencies: AdjacencyList, course: Course) -> list[CourseDependency]:
+
+def possible_paths(dependencies: AdjacencyList, course: Course) -> set[Course]:
     dep = dependencies.lookup(course)
     match dep:
         case None:
-            yield []
-        case Course(_):
-            for path in possible_paths(dependencies, dep):
-                yield [dep] + path
+            yield set()
         case _:
             for course_deps in possible_path(dep):
+                ret = set()
                 for crs in course_deps:
-                    # breakpoint()
-                    for path in possible_paths(dependencies, crs):
-                        yield [crs] + path
+                    for tdeps in possible_paths(dependencies, crs):
+                        ret.add(crs.code())
+                        ret.update(tdeps)
+                yield ret
 
 
 def show(code, sep, parser, deps):
@@ -86,22 +84,17 @@ def main() -> None:
             # coreqs = course["Corequisites"]
             # antireqs = course["Antirequisites"]
             if prepreqs is not None:
-                # show(code, "->", parser, prepreqs)
                 prereq = parser.transform(prepreqs)
-                print(f"{code} -> {prereq}")
                 db.add_entry_prereq(course_code.code(), prereq)
-                print("possible_paths: ")
-                for path in possible_path(prereq):
-                    print(f"- {path}")
             else:
                 db.add_entry_prereq(course_code.code(), None)
 
-            # if coreqs is not None:
-            #     show(code, "~>", parser, coreqs)
 
-            # if antireqs is not None:
-                # show(code, "!>
-    course = Course(AdjoinCourse({AtomicCourse("MATH", "425")}))
+    course = Course(AdjoinCourse({AtomicCourse("MATH", "510")}))
+    # course = Course.new_atomic("MATH", "273")
+    # course = Course.new_atomic("ECON", "211")
+    course = Course.new_atomic("MATH", "407")
+
     # breakpoint()
     for path in possible_paths(db, course):
         print(f"[Trans closure] {course}: {path}")
