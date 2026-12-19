@@ -1,6 +1,8 @@
-from parser import Parser, Course, CourseConjunction, CourseDisjunction, AdjoinCourse, AtomicCourse
 from typing import Tuple
 import json
+from collections.abc import Iterator
+
+from .parser import Parser, Course, CourseConjunction, CourseDisjunction, AdjoinCourse, AtomicCourse
 
 type CourseDependency = Course | CourseConjunction | CourseDisjunction
 
@@ -8,7 +10,9 @@ type CourseDependency = Course | CourseConjunction | CourseDisjunction
 class AdjacencyList:
     hmap: dict[str, CourseDependency]
 
-    def __init__(self, course_combinations: list[Tuple[Course, CourseDependency | None]] = []):
+    def __init__(self, course_combinations: list[Tuple[Course, CourseDependency | None]] | None = None):
+        if course_combinations is None:
+            course_combinations = []
         self.hmap = dict()
         for entry, prereqs in course_combinations:
             self.add_entry_prereq(entry, prereqs)
@@ -31,7 +35,7 @@ class AdjacencyList:
         return ret
 
 
-def possible_path(expression: Course | CourseConjunction | CourseDisjunction) -> list[Course]:
+def possible_path(expression: Course | CourseConjunction | CourseDisjunction) -> Iterator[list[Course]]:
     match expression:
         case Course(_) as course:
             yield [course]
@@ -47,7 +51,7 @@ def possible_path(expression: Course | CourseConjunction | CourseDisjunction) ->
             yield from possible_path(right)
 
 
-def possible_paths(dependencies: AdjacencyList, course: Course) -> set[Course]:
+def possible_paths(dependencies: AdjacencyList, course: Course) -> Iterator[set[Course]]:
     dep = dependencies.lookup(course)
     match dep:
         case None:
@@ -67,11 +71,11 @@ def show(code, sep, parser, deps):
 
 
 def main() -> None:
-    grammar_filepath = r"grammar/Expr.g4"
+    # grammar_filepath = r"grammar/Expr.g4"
     # deps = 'CSCI 235 OR ECON 318 OR CSCI 344 OR PETE 410 OR CSCI 447 OR (HST 440/REL 440 AND PHIL 101 AND Subject "HST" BETWEEN 100 and 199)'
     # deps = 'FRE 201 Intermediate French I (C- and above)'
 
-    parser = Parser(filepath=grammar_filepath)
+    parser = Parser()
 
     db = AdjacencyList()
 

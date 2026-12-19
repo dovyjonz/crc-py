@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
+from importlib.resources import files
+from pathlib import Path
+
 from dataclasses import dataclass
 import re
 from lark import Lark, Transformer, Token, ParseTree
 from enum import Enum
 
-from ansi import AnsiEscapeCode, ansi_str
-from courses import GradeLetter, AtomicCourse, RangeCourse, Course, CourseConjunction, CourseDisjunction, AdjoinCourse, Grade
+from .ansi import AnsiEscapeCode, ansi_str
+from .courses import GradeLetter, AtomicCourse, RangeCourse, Course, CourseConjunction, CourseDisjunction, AdjoinCourse, Grade
 
 whitespace_p = re.compile(r'\s+')
 
@@ -166,10 +169,14 @@ class Parser:
     debug: bool
     parser: Lark
 
-    def __init__(self, filepath, debug: bool = False):
+    def __init__(self, filepath: str | Path | None = None, debug: bool = False):
         self.debug = debug
-        with open(filepath, "r") as file:
-            grammar = file.read()
+
+        if filepath is None:
+            grammar = (files("crc_py") / "grammar" / "expr.lark").read_text(encoding="utf-8")
+        else:
+            with open(filepath, "r") as file:
+                grammar = file.read()
 
         self.parser = Lark(grammar, start="expression")
 

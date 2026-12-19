@@ -1,7 +1,7 @@
 from dataclasses import dataclass
 from enum import Enum
 
-from ansi import AnsiEscapeCode, ansi_str
+from .ansi import AnsiEscapeCode, ansi_str
 
 class GradeLetter(Enum):
     UNKNOWN = -1
@@ -18,6 +18,7 @@ class GradeLetter(Enum):
     C_MINUS = 60
     D_PLUS = 55
     D = 50
+    D_MINUS = 45
     F = 0
 
 
