@@ -2,10 +2,16 @@
 %import common.ESCAPED_STRING
 
 
-expression : expression CONJUNCTION expression
-        | expression DISJUNCTION expression
-        | "(" expression ")"
-        | course
+expression : disjunction_expression
+
+disjunction_expression : disjunction_expression DISJUNCTION conjunction_expression
+              | conjunction_expression
+
+conjunction_expression : conjunction_expression CONJUNCTION atom
+              | atom
+
+atom : "(" expression ")"
+     | course
 
 // course_conjunction : course_conjunction CONJUNCTION course  
 //                    | course CONJUNCTION course
@@ -58,4 +64,3 @@ ABOVE: "above"
 %ignore ANY
 // %ignore COURSE_ID
 // %ignore GRADE
-
