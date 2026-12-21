@@ -49,6 +49,8 @@ def possible_path(expression: Course | CourseConjunction | CourseDisjunction) ->
         case CourseDisjunction(left=left, right=right):
             yield from possible_path(left)
             yield from possible_path(right)
+        case _:
+            raise RuntimeError(f"Unsupported prerequisite expression: {expression!r}")
 
 
 def possible_paths(dependencies: AdjacencyList, course: Course) -> Iterator[set[str]]:
