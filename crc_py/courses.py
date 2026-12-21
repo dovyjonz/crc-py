@@ -1,3 +1,4 @@
+from __future__ import annotations
 from dataclasses import dataclass
 from enum import Enum
 
@@ -55,11 +56,11 @@ class AtomicCourse:
     def _code(self) -> str:
         return f"{self.subject} {self.code}"
 
-    def __hash__(self):
+    def __hash__(self) -> int:
         hashstr = self.subject + "," + self.code
         return hash(hashstr)
 
-    def __repr__(self):
+    def __repr__(self) -> str:
         ret = ansi_str(AnsiEscapeCode.RESET, AnsiEscapeCode.FOREGROUND_GREEN)
         ret += self.subject
         ret += " "
@@ -116,19 +117,23 @@ class AdjoinCourse:
     def merge(self, adjoin_course: AdjoinCourse) -> None:
         self.add(adjoin_course.courses)
 
-        
-
     def _code(self) -> str:
+        course_list = list(map(lambda x: str(x), self.courses))
+        course_list.sort()
+
         ret = ""
-        for course in self.courses:
-            ret += course._code()
+        for course in course_list:
+            ret += course
             ret += "/"
         return ret[:-1]
 
-    def __repr__(self):
+    def __repr__(self) -> str:
+        course_list = list(map(lambda x: str(x), self.courses))
+        course_list.sort()
+
         ret = ""
-        for course in self.courses:
-            ret += str(course)
+        for course in course_list:
+            ret += course
             ret += "/"
         return ret[:-1]
 
@@ -144,7 +149,7 @@ class Course:
         atomic_course = AtomicCourse(subject, code)
         return Course(AdjoinCourse({atomic_course}))
 
-    def code(self):
+    def code(self) -> str:
         return self.course._code()
 
     def __repr__(self) -> str:
@@ -153,8 +158,8 @@ class Course:
 
 @dataclass
 class CourseConjunction:
-    left: Course
-    right: Course
+    left: Course | CourseConjunction | CourseDisjunction
+    right: Course | CourseConjunction | CourseDisjunction
 
     def __repr__(self) -> str:
         ret = ansi_str(AnsiEscapeCode.RESET)
@@ -173,8 +178,8 @@ class CourseConjunction:
 
 @dataclass
 class CourseDisjunction:
-    left: Course
-    right: Course
+    left: Course | CourseConjunction | CourseDisjunction
+    right: Course | CourseConjunction | CourseDisjunction
 
     def __repr__(self) -> str:
         ret = ansi_str(AnsiEscapeCode.RESET)

@@ -39,7 +39,7 @@ class CourseTransformer(Transformer):
         if self.debug:
             print(f"grade: {grade_tokens}")
 
-        letter: GradeLetter = -1
+        letter: GradeLetter = GradeLetter.UNKNOWN
 
         match grade_tokens[0]:
             case Token("LETTER", "A"):
@@ -114,7 +114,7 @@ class CourseTransformer(Transformer):
 
     # TODO: Add grade handling
     def course(self, course_p: list[AdjoinCourse | Token]) -> Course:
-        filtered_course = list(filter(lambda x: type(x) is not Grade, course_p))
+        filtered_course = list(filter(lambda x: not isinstance(x, Grade), course_p))
         course = Course(filtered_course[0])
 
         if self.debug:

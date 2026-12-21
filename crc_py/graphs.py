@@ -8,9 +8,9 @@ type CourseDependency = Course | CourseConjunction | CourseDisjunction
 
 
 class AdjacencyList:
-    hmap: dict[str, CourseDependency]
+    hmap: dict[str, CourseDependency | None]
 
-    def __init__(self, course_combinations: list[Tuple[Course, CourseDependency | None]] | None = None):
+    def __init__(self, course_combinations: list[Tuple[str, CourseDependency | None]] | None = None) -> None:
         if course_combinations is None:
             course_combinations = []
         self.hmap = dict()
@@ -51,14 +51,14 @@ def possible_path(expression: Course | CourseConjunction | CourseDisjunction) ->
             yield from possible_path(right)
 
 
-def possible_paths(dependencies: AdjacencyList, course: Course) -> Iterator[set[Course]]:
+def possible_paths(dependencies: AdjacencyList, course: Course) -> Iterator[set[str]]:
     dep = dependencies.lookup(course)
     match dep:
         case None:
             yield set()
         case _:
             for course_deps in possible_path(dep):
-                ret = set()
+                ret: set[str] = set()
                 for crs in course_deps:
                     for tdeps in possible_paths(dependencies, crs):
                         ret.add(crs.code())

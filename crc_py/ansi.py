@@ -18,7 +18,7 @@ class AnsiEscapeCode:
     FOREGROUND_BRIGHT_MAGENTA = 95
 
 
-def ansi_str(code: AnsiEscapeCode, *args: list[AnsiEscapeCode]):
+def ansi_str(code: AnsiEscapeCode, *args: AnsiEscapeCode):
     ret = f"\x1b[{code}m"
     for i in args:
         ret += f"\x1b[{i}m"
