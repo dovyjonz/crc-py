@@ -1,46 +1,5816 @@
 [
   {
-    "code": "MATH 510",
-    "Prerequisites": "MATH 361"
+    "code": "ACCT 201",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
   },
   {
-    "code": "MATH 425",
-    "Prerequisites": "MATH 321 OR ECON 211"
+    "code": "ANT 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
   },
   {
-    "code": "MATH 407",
-    "Prerequisites": "(MATH 301 OR MATH 251) AND MATH 273"
+    "code": "ANT 110",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
   },
   {
-    "code": "MATH 301",
-    "Prerequisites": "MATH 273 AND MATH 251"
+    "code": "ANT 140",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
   },
   {
-    "code": "MATH 361",
-    "Prerequisites": "MATH 263 AND MATH 251"
+    "code": "ANT 160",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": "ANT 361"
   },
   {
-    "code": "MATH 321",
-    "Prerequisites": "MATH 162"
+    "code": "ANT 175",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": "( ANT 277 OR WLL 271 )"
   },
   {
-    "code": "MATH 273",
-    "Prerequisites": "MATH 161 AND MATH 162"
+    "code": "ANT 204",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
   },
   {
-    "code": "MATH 263",
-    "Prerequisites": "MATH 162"
+    "code": "ANT 214",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
   },
   {
-    "code": "MATH 251",
-    "Prerequisites": "MATH 161"
+    "code": "ANT 215",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
   },
   {
-    "code": "MATH 162",
-    "Prerequisites": "MATH 161"
+    "code": "ANT 222",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": "( ANT 222 OR SOC 222 )"
+  },
+  {
+    "code": "ANT 231",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 232",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 233",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 240",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 270",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 275",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 285",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 286",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 290",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 306",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 312",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 314",
+    "Prerequisites": "Subject \"HST\" BETWEEN 100 and 499 OR Subject \"SOC\" BETWEEN 100 and 499 OR Subject \"ANT\" BETWEEN 100 and 499 OR Subject \"PLS\" BETWEEN 100 and 499 OR Subject \"SOC\" BETWEEN 100 and 499 OR Subject \"ANT\" BETWEEN 100 and 499",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 316",
+    "Prerequisites": "ANT 110 OR Subject \"ANT\" BETWEEN 200 and 299 OR Subject \"ANT\" BETWEEN 200 and 299",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 317",
+    "Prerequisites": "ANT 101 OR ANT 140 OR ANT 110 OR ( WLL 171 OR ANT 175 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 331",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 333",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 345",
+    "Prerequisites": "ANT 110 OR ANT 120 OR ANT 120 OR ANT 140 OR ANT 160 OR ANT 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 361",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 375",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 380",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 385",
+    "Prerequisites": "ANT 110 OR SOC 101 OR WLL 121 OR ( WLL 102 OR PHIL 102 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 386",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 389",
+    "Prerequisites": "CSCI 100 OR CSCI 115 OR ENG 101 AND Subject \"ANT\" BETWEEN 100 and 499 OR Subject \"SOC\" BETWEEN 100 and 499 AND SOC 203 OR PLS 211 OR PHIL 240 OR ( HST 274 OR WLL 274 ) OR ECON 301 OR NUSM 302 OR GEOL 307 OR NUR 403 OR LING 431",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 398",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 399",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 400",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 401",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 402",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 403",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 410",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 412",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 420",
+    "Prerequisites": "Subject \"ANT\" BETWEEN 200 and 399 OR Subject \"ANT\" BETWEEN 200 and 399 OR Subject \"SOC\" BETWEEN 200 and 399 OR Subject \"SOC\" BETWEEN 200 and 399",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 421",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 435",
+    "Prerequisites": "ANT 140 OR ANT 231 OR ANT 232 OR ANT 240",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 440",
+    "Prerequisites": "Subject \"ANT\" BETWEEN 100 and 199 OR Subject \"ANT\" BETWEEN 100 and 199 OR Subject \"BIOL\" BETWEEN 100 and 199 OR Subject \"BIOL\" BETWEEN 100 and 199",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 475",
+    "Prerequisites": "ANT 110 OR PLS 210 OR SOC 201 OR ( ANT 214 OR SOC 214 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 481",
+    "Prerequisites": "ANT 110",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 482",
+    "Prerequisites": "( ANT 214 OR SOC 214 ) OR SOC 203",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 483",
+    "Prerequisites": "ANT 101 OR ANT 110 OR ANT 120 OR ANT 120 OR ANT 140 OR ANT 160",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 498",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ANT 499",
+    "Prerequisites": "ANT 498",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ASC 100",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ASC 110",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ASC 200",
+    "Prerequisites": "ASC 100 OR TEST 101 OR ( WCS 150 OR ASC 100 )",
+    "CoRequisites": null,
+    "AntiRequisites": "WCS 200 OR WCS 220 OR WCS 230 OR WCS 240 OR WCS 250 OR ( WCS 260 OR WLL 235 ) OR WCS 270"
+  },
+  {
+    "code": "ASC 300",
+    "Prerequisites": "ASC 200",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ASC 301",
+    "Prerequisites": "ASC 300",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BBA 201",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BBA 203",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BBA 208",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BBA 209",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BBA 210",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BBA 230",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BBA 240",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BBA 260",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BBA 311",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BBA 312",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BBA 313",
+    "Prerequisites": "FIN 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BBA 314",
+    "Prerequisites": "FIN 201 AND ACCT 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": "BIOL 110"
+  },
+  {
+    "code": "BIOL 105",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 110",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 110L",
+    "Prerequisites": null,
+    "CoRequisites": "BIOL 110",
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 120",
+    "Prerequisites": "BIOL 110",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 120L",
+    "Prerequisites": "BIOL 110 OR BIOL 110L",
+    "CoRequisites": "BIOL 120",
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 230",
+    "Prerequisites": "BIOL 110 OR BIOL 110",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 301",
+    "Prerequisites": "BIOL 120",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 301L",
+    "Prerequisites": "BIOL 120 OR BIOL 120L",
+    "CoRequisites": "BIOL 301",
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 305",
+    "Prerequisites": "( BIOL 120 AND BIOL 120L ) OR BIOL 120",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 305L",
+    "Prerequisites": "BIOL 120 OR BIOL 120L",
+    "CoRequisites": "BIOL 305",
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 310",
+    "Prerequisites": "BIOL 301 OR BIOL 305 OR BIOL 301 OR BIOL 305",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 320",
+    "Prerequisites": "BIOL 230 OR BIOL 230",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 321",
+    "Prerequisites": "BIOL 120",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 331",
+    "Prerequisites": "BIOL 230 OR BIOL 230",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 333",
+    "Prerequisites": "BIOL 120",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 340",
+    "Prerequisites": "( BIOL 120 OR ( BIOL 120 AND BIOL 120L ) ) AND MATH 310",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 341",
+    "Prerequisites": "CHEM 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 355",
+    "Prerequisites": "BIOL 120",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 363",
+    "Prerequisites": "BIOL 341 OR CHEM 341 OR CSCI 235",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 370",
+    "Prerequisites": "BIOL 120",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 370L",
+    "Prerequisites": null,
+    "CoRequisites": "BIOL 370",
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 380",
+    "Prerequisites": "BIOL 120",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 385",
+    "Prerequisites": "BIOL 120",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 392",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 398",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 399",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 425",
+    "Prerequisites": "BIOL 110 OR BIOL 110 AND BIOL 341 OR CHEM 341",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 430",
+    "Prerequisites": "BIOL 230 OR BIOL 230",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 440",
+    "Prerequisites": "BIOL 230 OR BIOL 230",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 445",
+    "Prerequisites": "BIOL 305 OR BIOL 305",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 450",
+    "Prerequisites": "BIOL 305 OR BIOL 305",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 450L",
+    "Prerequisites": "BIOL 305 OR BIOL 305",
+    "CoRequisites": "BIOL 450",
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 452",
+    "Prerequisites": "BIOL 231 OR BIOL 301 OR BIOL 331 OR BIOL 301",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 456",
+    "Prerequisites": null,
+    "CoRequisites": "BIOL 355",
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 460",
+    "Prerequisites": "BIOL 305 OR BIOL 305",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 468",
+    "Prerequisites": "( BIOL 110 OR BIOL 110 ) AND BIOL 120",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 470",
+    "Prerequisites": "BIOL 120 AND BIOL 110L AND ( BIOL 341 OR CHEM 341 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 471",
+    "Prerequisites": "BIOL 110 AND BIOL 120 AND CHEM 101 AND PHYS 161",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 471L",
+    "Prerequisites": null,
+    "CoRequisites": "BIOL 471",
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 481",
+    "Prerequisites": "BIOL 310",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 488",
+    "Prerequisites": "BIOL 301",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 490",
+    "Prerequisites": "BIOL 355",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 491",
+    "Prerequisites": "BIOL 490",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BIOL 492",
+    "Prerequisites": "BIOL 456",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BUS 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "BUS 420",
+    "Prerequisites": "BUS 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 200",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 201",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 202",
+    "Prerequisites": "CEE 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 203",
+    "Prerequisites": "MAE 200 OR CEE 200",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 204",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 300",
+    "Prerequisites": "CEE 203",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 301",
+    "Prerequisites": "CEE 203",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 302",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 303",
+    "Prerequisites": "CEE 302",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 304",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 305",
+    "Prerequisites": "MAE 300 OR EME 275 OR CEE 304",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 306",
+    "Prerequisites": "ENG 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 350",
+    "Prerequisites": "CEE 201 AND CEE 202",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 352",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 353",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 400",
+    "Prerequisites": "CEE 204",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 401",
+    "Prerequisites": "CEE 306",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 450",
+    "Prerequisites": "CEE 300 AND CEE 301",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 454",
+    "Prerequisites": "ECE 306 OR CEE 303",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 455",
+    "Prerequisites": "CEE 202",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 457",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 458",
+    "Prerequisites": "CEE 204",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 460",
+    "Prerequisites": "CEE 305",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 462",
+    "Prerequisites": "CEE 306 AND CEE 303",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 463",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 465",
+    "Prerequisites": "CEE 306",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 466",
+    "Prerequisites": "CEE 200",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 467",
+    "Prerequisites": "CEE 303",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CEE 470",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 100",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": "CHEM 090"
+  },
+  {
+    "code": "CHEM 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 101L",
+    "Prerequisites": null,
+    "CoRequisites": "CHEM 101",
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 102",
+    "Prerequisites": "CHEM 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 104",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": "CHEM 091"
+  },
+  {
+    "code": "CHEM 105",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": "CHEM 092"
+  },
+  {
+    "code": "CHEM 189a",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 189c",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 211",
+    "Prerequisites": "CHEM 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 211L",
+    "Prerequisites": "CHEM 101L",
+    "CoRequisites": "CHEM 211",
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 212",
+    "Prerequisites": "CHEM 211 OR CHEM 191",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 212L",
+    "Prerequisites": "CHEM 211L",
+    "CoRequisites": "CHEM 212 OR CHEM 292",
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 220",
+    "Prerequisites": "CHEM 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 220L",
+    "Prerequisites": "CHEM 101L",
+    "CoRequisites": "CHEM 220",
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 250",
+    "Prerequisites": "CHEM 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 320",
+    "Prerequisites": "CHEM 220",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 320L",
+    "Prerequisites": "( CHEM 220 AND CHEM 220L ) OR CHEM 220",
+    "CoRequisites": "CHEM 320",
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 331",
+    "Prerequisites": "CHEM 220 AND PHYS 161",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 331L",
+    "Prerequisites": null,
+    "CoRequisites": "CHEM 331",
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 332",
+    "Prerequisites": "CHEM 331",
+    "CoRequisites": "MATH 274",
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 332L",
+    "Prerequisites": null,
+    "CoRequisites": "CHEM 332 AND CHEM 331L",
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 341",
+    "Prerequisites": "CHEM 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 341L",
+    "Prerequisites": "CHEM 212L",
+    "CoRequisites": "CHEM 341",
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 350",
+    "Prerequisites": "CHEM 212 AND CHEM 212L AND CHEM 250",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 350L",
+    "Prerequisites": "CHEM 212 AND CHEM 212L AND CHEM 250",
+    "CoRequisites": "CHEM 350",
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 380",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 400",
+    "Prerequisites": "CHEM 380",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 410",
+    "Prerequisites": "CHEM 212",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 411",
+    "Prerequisites": "CHEM 212 AND MATH 161",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 431",
+    "Prerequisites": "CHEM 332 AND ( CSCI 111 OR CSCI 150 OR CSCI 151 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 432",
+    "Prerequisites": "CHEM 341 AND ( CSCI 111 OR CSCI 150 OR CSCI 151 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 433",
+    "Prerequisites": "CHEM 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 440",
+    "Prerequisites": "CHEM 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 441",
+    "Prerequisites": "CHEM 331 AND CHEM 341",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 445",
+    "Prerequisites": "CHEM 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 451",
+    "Prerequisites": "CHEM 350",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 471",
+    "Prerequisites": "CHEM 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 488",
+    "Prerequisites": "CHEM 380",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 489",
+    "Prerequisites": "CHEM 488",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHEM 490",
+    "Prerequisites": "CHEM 331 AND CHEM 250",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 200",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 201",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 202",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 203",
+    "Prerequisites": "CHME 222",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 222",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 300",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 301",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 302",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 303",
+    "Prerequisites": "CHME 200 AND CHME 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 304",
+    "Prerequisites": "CHME 200",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 305L",
+    "Prerequisites": "CHME 201 AND CHME 202 AND CHME 300",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 306",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 351",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 352",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 353",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 354",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 400",
+    "Prerequisites": "CHME 300 AND CHME 304",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 401",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 402",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 403",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 404",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 421",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 453",
+    "Prerequisites": "CHME 202",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 454",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 459",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHME 461",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHN 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHN 102",
+    "Prerequisites": "CHN 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHN 201",
+    "Prerequisites": "CHN 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHN 202",
+    "Prerequisites": "CHN 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CHN 301",
+    "Prerequisites": "CHN 202",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 111",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": "CSCI 101 OR CSCI 115 OR CSCI 151 OR ENG 101"
+  },
+  {
+    "code": "CSCI 115",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": "CSCI 101 OR CSCI 111 OR CSCI 151 OR ENG 101"
+  },
+  {
+    "code": "CSCI 151",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": "CSCI 111 OR CSCI 115 OR ENG 101"
+  },
+  {
+    "code": "CSCI 152",
+    "Prerequisites": "CSCI 151",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 231",
+    "Prerequisites": "CSCI 151",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 235",
+    "Prerequisites": "CSCI 152",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 245",
+    "Prerequisites": "CSCI 152",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 262",
+    "Prerequisites": "CSCI 152",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 270",
+    "Prerequisites": "CSCI 152",
+    "CoRequisites": "MATH 251",
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 272",
+    "Prerequisites": "CSCI 151",
+    "CoRequisites": "MATH 251",
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 281",
+    "Prerequisites": "CSCI 152",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 299",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 307",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 321",
+    "Prerequisites": "CSCI 152",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 325",
+    "Prerequisites": "CSCI 332",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 332",
+    "Prerequisites": "CSCI 231",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 333",
+    "Prerequisites": "CSCI 152",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 335",
+    "Prerequisites": "CSCI 231 OR ELCE 202",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 341",
+    "Prerequisites": "CSCI 152",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 344",
+    "Prerequisites": "CSCI 341 AND MATH 273",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 355",
+    "Prerequisites": "CSCI 235 AND CSCI 272",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 361",
+    "Prerequisites": "CSCI 152",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 363",
+    "Prerequisites": "CSCI 235",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 364",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 371",
+    "Prerequisites": "CSCI 270",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 390",
+    "Prerequisites": "CSCI 152",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 393",
+    "Prerequisites": "CSCI 390",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 395",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 398",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 399",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 408",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 409",
+    "Prerequisites": "CSCI 408",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 423",
+    "Prerequisites": "CSCI 332",
+    "CoRequisites": null,
+    "AntiRequisites": "PHYS 421"
+  },
+  {
+    "code": "CSCI 431",
+    "Prerequisites": "CSCI 332",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 434",
+    "Prerequisites": null,
+    "CoRequisites": "CSCI 333",
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 435",
+    "Prerequisites": "CSCI 270",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 436",
+    "Prerequisites": "CSCI 333",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 437",
+    "Prerequisites": "ROBT 206",
+    "CoRequisites": "CSCI 333",
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 438",
+    "Prerequisites": "CSCI 235",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 447",
+    "Prerequisites": "MATH 273 AND MATH 321",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 462",
+    "Prerequisites": "CSCI 361",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 471",
+    "Prerequisites": "MATH 251",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 490",
+    "Prerequisites": "MATH 273 AND MATH 321",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 491",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 493",
+    "Prerequisites": "ROBT 206 AND CSCI 152",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 494",
+    "Prerequisites": "CSCI 390 AND MATH 273",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "CSCI 496",
+    "Prerequisites": "CSCI 390 AND MATH 273",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "DUT 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "DUT 102",
+    "Prerequisites": "DUT 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "DUT 201",
+    "Prerequisites": "DUT 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 102",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 120",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 201",
+    "Prerequisites": "ECON 101 AND ( MATH 161 OR MATH 162 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 202",
+    "Prerequisites": "ECON 102 AND ( MATH 161 OR MATH 162 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
   },
   {
     "code": "ECON 211",
-    "Prerequisites": "ECON 101 OR ECON 102"
+    "Prerequisites": "ECON 101 OR ECON 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 220",
+    "Prerequisites": "MATH 161 OR MATH 162",
+    "CoRequisites": null,
+    "AntiRequisites": "ECON 201 OR ECON 202"
+  },
+  {
+    "code": "ECON 300",
+    "Prerequisites": "ECON 101 AND ECON 102 OR CSCI 151 OR CSCI 235 OR CSCI 390 OR MATH 321 OR MATH 322",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 301",
+    "Prerequisites": "ECON 211 OR ( MATH 321 AND ( MATH 322 OR MATH 310 ) )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 302",
+    "Prerequisites": "ECON 201 OR ECON 101 AND MATH 251",
+    "CoRequisites": null,
+    "AntiRequisites": "PLS 315"
+  },
+  {
+    "code": "ECON 305",
+    "Prerequisites": "ECON 201",
+    "CoRequisites": "ECON 211",
+    "AntiRequisites": "ECON 398"
+  },
+  {
+    "code": "ECON 318",
+    "Prerequisites": "ECON 301",
+    "CoRequisites": null,
+    "AntiRequisites": "ECON 336"
+  },
+  {
+    "code": "ECON 319",
+    "Prerequisites": "ECON 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 320",
+    "Prerequisites": "ECON 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 322",
+    "Prerequisites": "ECON 201",
+    "CoRequisites": null,
+    "AntiRequisites": "ECON 331"
+  },
+  {
+    "code": "ECON 325",
+    "Prerequisites": "ECON 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 326",
+    "Prerequisites": "ECON 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 333",
+    "Prerequisites": "ECON 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 335",
+    "Prerequisites": "ECON 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 336",
+    "Prerequisites": "ECON 301",
+    "CoRequisites": null,
+    "AntiRequisites": "ECON 318"
+  },
+  {
+    "code": "ECON 337",
+    "Prerequisites": "ECON 211 OR MATH 322",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 339",
+    "Prerequisites": "ECON 201 AND ECON 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 341",
+    "Prerequisites": "ECON 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 400",
+    "Prerequisites": "ECON 300",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 402",
+    "Prerequisites": "ECON 202",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 403",
+    "Prerequisites": "ECON 201 AND ECON 301",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 412",
+    "Prerequisites": "( ECON 201 AND ECON 301 ) OR ( ECON 101 AND MATH 251 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 413",
+    "Prerequisites": "ECON 301",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 414",
+    "Prerequisites": "( ECON 202 AND ECON 301 ) OR ( ECON 202 AND MATH 322 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 415",
+    "Prerequisites": "ECON 301",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 418",
+    "Prerequisites": "ECON 201 AND ( ECON 301 OR MATH 322 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 433",
+    "Prerequisites": "ECON 301",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 434",
+    "Prerequisites": "ECON 301",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 443",
+    "Prerequisites": "ECON 202 AND ECON 301",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 449",
+    "Prerequisites": "ECON 202 AND ECON 301",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 455",
+    "Prerequisites": "ECON 201 AND ECON 202",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ECON 498",
+    "Prerequisites": "ECON 201 OR ECON 202 OR MATH 322 OR MATH 321",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 200",
+    "Prerequisites": "MATH 162 AND PHYS 162",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 201",
+    "Prerequisites": "ELCE 200",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 201L",
+    "Prerequisites": null,
+    "CoRequisites": "ELCE 201",
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 202",
+    "Prerequisites": "MATH 162 AND PHYS 162 AND ENG 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 202L",
+    "Prerequisites": null,
+    "CoRequisites": "ELCE 202",
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 203",
+    "Prerequisites": "MATH 162 AND PHYS 162",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 203L",
+    "Prerequisites": null,
+    "CoRequisites": "ELCE 203",
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 204",
+    "Prerequisites": "ENG 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 204L",
+    "Prerequisites": "ENG 103",
+    "CoRequisites": "ELCE 204",
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 205",
+    "Prerequisites": "MATH 162",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 300",
+    "Prerequisites": "ELCE 202",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 300L",
+    "Prerequisites": null,
+    "CoRequisites": "ELCE 300",
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 301",
+    "Prerequisites": "ELCE 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 301L",
+    "Prerequisites": "ELCE 201L",
+    "CoRequisites": "ELCE 301",
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 302",
+    "Prerequisites": "ELCE 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 302L",
+    "Prerequisites": "ELCE 201",
+    "CoRequisites": "ELCE 302",
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 303",
+    "Prerequisites": "ELCE 200",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 303L",
+    "Prerequisites": "ELCE 200",
+    "CoRequisites": "ELCE 303",
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 304",
+    "Prerequisites": "ENG 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 304L",
+    "Prerequisites": null,
+    "CoRequisites": "ELCE 304",
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 305",
+    "Prerequisites": "CSCI 151 OR ENG 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 306",
+    "Prerequisites": "ELCE 203",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 307",
+    "Prerequisites": "ELCE 203",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 307L",
+    "Prerequisites": "ELCE 203 AND ELCE 203L",
+    "CoRequisites": "ELCE 307",
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 308",
+    "Prerequisites": "ELCE 203",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 311",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": "ENG 400"
+  },
+  {
+    "code": "ELCE 350",
+    "Prerequisites": "PHYS 162 AND ENG 200 AND ELCE 200",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 352",
+    "Prerequisites": "ELCE 200",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 354",
+    "Prerequisites": "ELCE 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 355",
+    "Prerequisites": "ELCE 303",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 403",
+    "Prerequisites": "ELCE 307",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 452",
+    "Prerequisites": "ELCE 200",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 455",
+    "Prerequisites": "ENG 101 OR CSCI 151",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 458",
+    "Prerequisites": "ENG 200",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 459",
+    "Prerequisites": "ELCE 301",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 461",
+    "Prerequisites": "ELCE 202",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 461L",
+    "Prerequisites": null,
+    "CoRequisites": "ELCE 461",
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 462",
+    "Prerequisites": "ENG 201 AND ( ELCE 308 OR ELCE 304 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 463",
+    "Prerequisites": "ENG 101 AND MATH 162 AND ENG 200",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 466",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 468",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 469",
+    "Prerequisites": "PHYS 162 AND MATH 162",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 470",
+    "Prerequisites": "ELCE 203",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 471",
+    "Prerequisites": "ENG 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ELCE 486",
+    "Prerequisites": "MATH 162 AND PHYS 162",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ENG 100",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ENG 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": "CSCI 151 OR CSCI 111 OR CSCI 115 OR CSCI 152 OR CSCI 408 OR CSCI 409"
+  },
+  {
+    "code": "ENG 102",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ENG 103",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ENG 200",
+    "Prerequisites": "MATH 162",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ENG 201",
+    "Prerequisites": "MATH 162",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ENG 202",
+    "Prerequisites": "ENG 200",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ENG 400",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "FIN 201",
+    "Prerequisites": "BUS 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "FRE 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "FRE 102",
+    "Prerequisites": "FRE 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "FRE 201",
+    "Prerequisites": "FRE 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "FRE 312",
+    "Prerequisites": "FRE 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 103",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 201",
+    "Prerequisites": "GEOL 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 202",
+    "Prerequisites": "GEOL 101 OR GEOL 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 203",
+    "Prerequisites": "GEOL 101 OR GEOL 202",
+    "CoRequisites": "GEOL 202",
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 204",
+    "Prerequisites": "GEOL 101 OR GEOL 102 AND GEOL 202",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 205",
+    "Prerequisites": "GEOL 101 OR GEOL 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 206",
+    "Prerequisites": "GEOL 202",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 207",
+    "Prerequisites": "GEOL 101 OR GEOL 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 301",
+    "Prerequisites": "GEOL 101 OR GEOL 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 302",
+    "Prerequisites": "GEOL 101 OR GEOL 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 303",
+    "Prerequisites": "( GEOL 101 OR GEOL 102 ) AND GEOL 202",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 304",
+    "Prerequisites": "GEOL 204",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 305",
+    "Prerequisites": "GEOL 101 OR GEOL 102 OR GEOL 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 306",
+    "Prerequisites": "GEOL 101 OR GEOL 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 307",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 309",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 310",
+    "Prerequisites": "GEOL 303 OR GEOL 301",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 401",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 402",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 403",
+    "Prerequisites": "MATH 161",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 404",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 405",
+    "Prerequisites": "GEOL 404",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 408",
+    "Prerequisites": "GEOL 402",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GEOL 411",
+    "Prerequisites": "GEOL 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GER 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GER 102",
+    "Prerequisites": "GER 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GER 201",
+    "Prerequisites": "GER 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "GER 202",
+    "Prerequisites": "GER 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 100",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 104",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 110",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 121",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 122",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 123",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 124",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 131",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 132",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 205",
+    "Prerequisites": "Subject \"HST\" BETWEEN 100 and 199",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 206",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 212",
+    "Prerequisites": "Subject \"HST\" BETWEEN 100 and 199",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 243",
+    "Prerequisites": "HST 100",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 245",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 271",
+    "Prerequisites": "HST 100",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 272",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 273",
+    "Prerequisites": "Subject \"HST\" BETWEEN 100 and 199",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 274",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 319",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 320",
+    "Prerequisites": "Subject \"HST\" BETWEEN 100 and 199",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 331",
+    "Prerequisites": "HST 100 OR Subject \"HST\" BETWEEN 100 and 199",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 336",
+    "Prerequisites": "HST 100",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 345",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 375",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 380",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 399",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 400",
+    "Prerequisites": "HST 100 AND Subject \"HST\" BETWEEN 100 and 499",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 424",
+    "Prerequisites": "Subject \"HST\" BETWEEN 100 and 199 OR Subject \"HST\" BETWEEN 200 and 299 OR Subject \"HST\" BETWEEN 300 and 399 OR Subject \"HST\" BETWEEN 400 and 499",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 433",
+    "Prerequisites": "HST 100",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 435",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 440",
+    "Prerequisites": "Subject \"REL\" BETWEEN 100 and 200 OR Subject \"REL\" BETWEEN 100 and 200 OR Subject \"HST\" BETWEEN 100 and 200",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 441",
+    "Prerequisites": "Subject \"HST\" BETWEEN 200 and 299 OR Subject \"HST\" BETWEEN 300 and 399 OR Subject \"WLL\" BETWEEN 200 and 299 OR Subject \"WLL\" BETWEEN 300 and 399",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 443",
+    "Prerequisites": "HST 100 AND Subject \"HST\" BETWEEN 200 and 299 AND Subject \"HST\" BETWEEN 300 and 399",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 447",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 451",
+    "Prerequisites": "HST 100 AND Subject \"HST\" BETWEEN 200 and 499 OR Subject \"REL\" BETWEEN 200 and 499",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 462",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 498",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "HST 499",
+    "Prerequisites": "HST 498",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 001",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 150",
+    "Prerequisites": "KLL 100",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 201",
+    "Prerequisites": "KAZ 150 OR KLL 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 202",
+    "Prerequisites": "KAZ 201 OR KLL 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 212",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": "KAZ 211"
+  },
+  {
+    "code": "KAZ 300",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 304",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": "KAZ 304 OR KAZ 303"
+  },
+  {
+    "code": "KAZ 312",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 313",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 349",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 350",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 351",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 356",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 357",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 359",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 362",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 363",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 364",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 366",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 368",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 371",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 372",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 373",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 374",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 376",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 377",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 378",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 379",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 410",
+    "Prerequisites": "Subject \"KAZ\" BETWEEN 300 and 399 OR Subject \"KAZ\" BETWEEN 300 and 399",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 411",
+    "Prerequisites": "Subject \"KAZ\" BETWEEN 300 and 399",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KAZ 412",
+    "Prerequisites": "Subject \"KAZ\" BETWEEN 300 and 399",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KFL 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KFL 102",
+    "Prerequisites": "KFL 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KFL 201",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KFL 202",
+    "Prerequisites": "KFL 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KOR 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KOR 102",
+    "Prerequisites": "KOR 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KOR 201",
+    "Prerequisites": "KOR 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "KOR 202",
+    "Prerequisites": "KOR 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 111",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": "LING 131"
+  },
+  {
+    "code": "LING 130",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 131",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 140",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 180",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 231",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 240",
+    "Prerequisites": "LING 130 OR LING 131",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 261",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 270",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 271",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 273",
+    "Prerequisites": "LING 131",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 274",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 277",
+    "Prerequisites": "LING 131",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 278",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 280",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 346",
+    "Prerequisites": "LING 131",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 350",
+    "Prerequisites": "LING 131",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 371",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 374",
+    "Prerequisites": "LING 131",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 375",
+    "Prerequisites": "LING 131",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 376",
+    "Prerequisites": "LING 131 OR LING 272 OR LING 273",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 377",
+    "Prerequisites": "LING 131 AND ( LING 240 OR LING 270 OR LING 273 OR LING 277 OR LING 278 OR ( LING 280 OR TUR 280 ) OR LING 375 OR LING 470 OR LING 374 OR LING 140 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 389",
+    "Prerequisites": "LING 131",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 431",
+    "Prerequisites": "LING 131 AND Subject \"LING\" BETWEEN 200 and 299",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 461",
+    "Prerequisites": "LING 130 OR LING 131",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 473",
+    "Prerequisites": "LING 131",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 479",
+    "Prerequisites": "LING 273 AND ( LING 375 OR LING 377 OR LING 461 OR LING 473 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 480",
+    "Prerequisites": "LING 131 OR LING 130 OR LING 140 OR LING 240 OR LING 270 OR LING 273 OR LING 277 OR LING 278 OR ( LING 280 OR TUR 280 ) OR LING 375 OR LING 374 OR LING 470",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 482",
+    "Prerequisites": "LING 131 OR LING 272",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "LING 491",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 201",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 202",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 205",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 206",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 300",
+    "Prerequisites": "PHYS 161",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 301",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 302",
+    "Prerequisites": "MAE 205",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 303",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 305",
+    "Prerequisites": "MAE 300 OR EME 275",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 306",
+    "Prerequisites": "ENG 202 AND MAE 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 307",
+    "Prerequisites": "MAE 206",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 350",
+    "Prerequisites": "MAE 200 OR CEE 200",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 351",
+    "Prerequisites": "MAE 301 OR BENG 226",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 353",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 400",
+    "Prerequisites": "MAE 300 AND MAE 301",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 401",
+    "Prerequisites": "MAE 302",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 450",
+    "Prerequisites": "MAE 205",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 451",
+    "Prerequisites": "( MAE 303 AND MAE 340 ) OR MMAE 603",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 454",
+    "Prerequisites": "MAE 300",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 455",
+    "Prerequisites": "MAE 340 OR MAE 305",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 456",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 457",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 458",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 459",
+    "Prerequisites": "ENG 102 AND CEE 200",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 460",
+    "Prerequisites": "MAE 300 AND ENG 202",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 462",
+    "Prerequisites": "MAE 300 AND MAE 305",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 463",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 464",
+    "Prerequisites": "ENG 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 465",
+    "Prerequisites": "ENG 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 466",
+    "Prerequisites": "ENG 202 AND MATH 162",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 467",
+    "Prerequisites": "MAE 301",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 468",
+    "Prerequisites": "MAE 300 AND MAE 301",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MAE 469",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 109",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": "MATH 161"
+  },
+  {
+    "code": "MATH 161",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 162",
+    "Prerequisites": "MATH 161",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 251",
+    "Prerequisites": "MATH 161",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 263",
+    "Prerequisites": "MATH 162",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 273",
+    "Prerequisites": "MATH 161",
+    "CoRequisites": "MATH 162",
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 274",
+    "Prerequisites": "MATH 162",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 275",
+    "Prerequisites": "MATH 161 OR CSCI 151",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 301",
+    "Prerequisites": "MATH 273 AND MATH 251",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 302",
+    "Prerequisites": "MATH 273 AND MATH 251",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 310",
+    "Prerequisites": "MATH 161",
+    "CoRequisites": null,
+    "AntiRequisites": "MATH 321"
+  },
+  {
+    "code": "MATH 321",
+    "Prerequisites": "MATH 162",
+    "CoRequisites": null,
+    "AntiRequisites": "ECON 211 OR PLS 211"
+  },
+  {
+    "code": "MATH 322",
+    "Prerequisites": "MATH 321 OR ECON 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 323",
+    "Prerequisites": "MATH 321 OR ECON 211 OR ( MATH 162 AND MATH 310 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 350",
+    "Prerequisites": "MATH 321",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 351",
+    "Prerequisites": "MATH 274 AND MATH 263",
+    "CoRequisites": null,
+    "AntiRequisites": "ENG 202"
+  },
+  {
+    "code": "MATH 361",
+    "Prerequisites": "MATH 263 AND MATH 251",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 371",
+    "Prerequisites": "MATH 273 AND MATH 274",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 403",
+    "Prerequisites": "MATH 302",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 407",
+    "Prerequisites": "( MATH 301 OR MATH 251 ) AND MATH 273",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 411",
+    "Prerequisites": "MATH 273 AND MATH 263",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 412",
+    "Prerequisites": "MATH 273 AND MATH 263",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 417",
+    "Prerequisites": "MATH 273 AND ( MATH 251 OR MATH 301 OR MATH 355 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 423",
+    "Prerequisites": "MATH 321 OR ECON 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 424",
+    "Prerequisites": "MATH 321 OR ECON 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 425",
+    "Prerequisites": "MATH 321 OR ECON 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 440",
+    "Prerequisites": "MATH 322",
+    "CoRequisites": null,
+    "AntiRequisites": "SOC 203 OR PLS 211"
+  },
+  {
+    "code": "MATH 446",
+    "Prerequisites": "MATH 322",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 449",
+    "Prerequisites": "MATH 322",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 455",
+    "Prerequisites": "MATH 321 OR ECON 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 456",
+    "Prerequisites": "MATH 361 AND MATH 273 AND MATH 274",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 460",
+    "Prerequisites": "MATH 361",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 461",
+    "Prerequisites": "MATH 361",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 462",
+    "Prerequisites": "MATH 251 AND MATH 273",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 465",
+    "Prerequisites": "MATH 273 AND MATH 361",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 466",
+    "Prerequisites": "MATH 273 AND MATH 263",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 471",
+    "Prerequisites": "MATH 273 AND MATH 274",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 477",
+    "Prerequisites": "MATH 351",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 480",
+    "Prerequisites": "MATH 263",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 481",
+    "Prerequisites": "MATH 274",
+    "CoRequisites": "MATH 480",
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 482",
+    "Prerequisites": "MATH 263 AND MATH 274",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 490",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 491",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 492",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 497",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 498",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MATH 499",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MINE 201",
+    "Prerequisites": "SMG 100 AND MATH 162 AND CHEM 101 AND PHYS 162",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MINE 301",
+    "Prerequisites": "SMG 100",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MINE 302",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MINE 303",
+    "Prerequisites": "SMG 100 AND PHYS 162 AND ROBT 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MINE 304",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MINE 305",
+    "Prerequisites": "MINE 302",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MINE 306",
+    "Prerequisites": "MINE 302",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MINE 307",
+    "Prerequisites": "MINE 302",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MINE 310",
+    "Prerequisites": "MINE 302",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MINE 401",
+    "Prerequisites": "MINE 302",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MINE 402",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MINE 403",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MINE 404",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MINE 405",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MINE 407",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MINE 480",
+    "Prerequisites": "MINE 307 OR MINE 306",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MINE 489",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "MINE 490",
+    "Prerequisites": "MINE 489",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 121",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 122",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 202",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 205",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 212",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 213",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 221",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 301",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 302",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 303",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 304",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 305",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 306",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 307",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 308",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 311C",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 312C",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 313C",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 314C",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 321",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 322",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 401",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 402",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 403",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 404",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 405",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 407",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 411C",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 412",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 413C",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 415C",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 421",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUR 422",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 102",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 103",
+    "Prerequisites": "NUSM 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 301",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 302",
+    "Prerequisites": "MATH 161",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 303",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 304",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 305",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 306",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 310",
+    "Prerequisites": "NUSM 301 OR NUSM 302 OR NUSM 303",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 401",
+    "Prerequisites": "NUSM 310",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 402",
+    "Prerequisites": "NUSM 310",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 403",
+    "Prerequisites": "NUSM 310",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 404",
+    "Prerequisites": "NUSM 310",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 405",
+    "Prerequisites": "NUSM 310",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 406",
+    "Prerequisites": "NUSM 310",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 407",
+    "Prerequisites": "NUSM 310",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 408",
+    "Prerequisites": "NUSM 310",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 410",
+    "Prerequisites": "NUSM 310",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 411",
+    "Prerequisites": "NUSM 310",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 411a",
+    "Prerequisites": "NUSM 310",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 411b",
+    "Prerequisites": "NUSM 310",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 412",
+    "Prerequisites": "NUSM 310",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 413",
+    "Prerequisites": "NUSM 310",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 414",
+    "Prerequisites": "NUSM 310",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 415",
+    "Prerequisites": "NUSM 310",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 416",
+    "Prerequisites": "NUSM 310",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "NUSM 417",
+    "Prerequisites": "NUSM 310",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PER 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PER 102",
+    "Prerequisites": "PER 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PER 202",
+    "Prerequisites": "PER 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PETE 201",
+    "Prerequisites": "MATH 161",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PETE 202",
+    "Prerequisites": "ENG 200",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PETE 203",
+    "Prerequisites": "PETE 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PETE 204",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PETE 301",
+    "Prerequisites": "ENG 200 OR ENG 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PETE 302",
+    "Prerequisites": "PETE 204",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PETE 303",
+    "Prerequisites": "GEOL 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PETE 304",
+    "Prerequisites": "PETE 203",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PETE 305",
+    "Prerequisites": "PETE 302",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PETE 306",
+    "Prerequisites": "PETE 302",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PETE 307",
+    "Prerequisites": "PETE 201 OR PETE 302",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PETE 311",
+    "Prerequisites": "PETE 301 AND PETE 302",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PETE 400",
+    "Prerequisites": "PETE 302 AND PETE 203",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PETE 404",
+    "Prerequisites": "GEOL 101 OR GEOL 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PETE 405",
+    "Prerequisites": "PETE 204",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PETE 407",
+    "Prerequisites": "PETE 400",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PETE 409",
+    "Prerequisites": "PETE 307 AND PETE 203",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PETE 410",
+    "Prerequisites": "MATH 161",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PETE 421",
+    "Prerequisites": "PETE 203 AND PETE 304",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 124",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 131",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 141",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 160",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 207",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 210",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 213",
+    "Prerequisites": "PHIL 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 232",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 240",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 314",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 319",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 320",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 350",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 352",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 360",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 362",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 370",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 371",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 375",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 377",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 383",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 393",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 398",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 399",
+    "Prerequisites": "PHIL 101 OR PHIL 210 OR PHIL 320 OR ( PHIL 230 OR PLS 230 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHIL 431",
+    "Prerequisites": "Subject \"PHIL\" BETWEEN 100 and 199 OR Subject \"PHIL\" BETWEEN 200 and 299 OR Subject \"PHIL\" BETWEEN 300 and 399 OR Subject \"PHIL\" BETWEEN 400 and 499 OR PLS 120 OR ( PLS 328 OR REL 328 ) OR PLS 437",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 161",
+    "Prerequisites": null,
+    "CoRequisites": "MATH 161",
+    "AntiRequisites": "PHYS 171"
+  },
+  {
+    "code": "PHYS 162",
+    "Prerequisites": "PHYS 161 OR PHYS 151",
+    "CoRequisites": null,
+    "AntiRequisites": "PHYS 172"
+  },
+  {
+    "code": "PHYS 201",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 202",
+    "Prerequisites": "PHYS 162",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 221",
+    "Prerequisites": "( PHYS 162 OR PHYS 172 ) AND MATH 273",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 222",
+    "Prerequisites": "PHYS 221",
+    "CoRequisites": "MATH 274",
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 250",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 261",
+    "Prerequisites": "MATH 162 AND ( PHYS 152 OR PHYS 162 OR PHYS 172 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 270",
+    "Prerequisites": "( CSCI 150 OR CSCI 151 OR CSCI 115 ) AND MATH 162",
+    "CoRequisites": "MATH 273",
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 280",
+    "Prerequisites": "MATH 263 AND ( PHYS 162 OR PHYS 172 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 291",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 299",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 315",
+    "Prerequisites": "( PHYS 172 OR PHYS 162 ) AND MATH 274",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 361",
+    "Prerequisites": null,
+    "CoRequisites": "PHYS 315 OR PHYS 411",
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 362",
+    "Prerequisites": "PHYS 361",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 370",
+    "Prerequisites": "PHYS 361",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 395",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 399",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 421",
+    "Prerequisites": "PHYS 270 OR CSCI 151 OR CSCI 115",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 451",
+    "Prerequisites": "PHYS 221 AND PHYS 361",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 452",
+    "Prerequisites": "PHYS 451",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 462",
+    "Prerequisites": "MATH 162 AND PHYS 221",
+    "CoRequisites": "PHYS 451",
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 463",
+    "Prerequisites": "MATH 162 AND PHYS 221 AND MATH 274",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 465",
+    "Prerequisites": "PHYS 370",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 470",
+    "Prerequisites": "PHYS 261 OR PHYS 473 OR CHEM 331 OR MAE 301 OR CHME 201 OR ELCE 204",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 473",
+    "Prerequisites": "PHYS 261 OR CHEM 331 OR MAE 301 OR CHME 201 OR ELCE 204",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 474",
+    "Prerequisites": "PHYS 162",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 483",
+    "Prerequisites": "PHYS 280",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 491",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 498",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PHYS 499",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 100",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 102",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 120",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 140",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 150",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 204",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 210",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 211",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": "ECON 211"
+  },
+  {
+    "code": "PLS 312",
+    "Prerequisites": "PLS 211 OR ECON 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 315",
+    "Prerequisites": "PLS 211 OR ECON 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 327",
+    "Prerequisites": "PLS 120",
+    "CoRequisites": null,
+    "AntiRequisites": "PHIL 131"
+  },
+  {
+    "code": "PLS 329",
+    "Prerequisites": "PLS 120",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 330",
+    "Prerequisites": "PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 338",
+    "Prerequisites": "( PLS 140 OR PLS 101 ) AND PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 341",
+    "Prerequisites": "PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 345",
+    "Prerequisites": "PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 351",
+    "Prerequisites": "PLS 150 AND PLS 210 AND PLS 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 352",
+    "Prerequisites": "PLS 150 AND PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 354",
+    "Prerequisites": "PLS 150 AND PLS 140 AND PLS 120 AND PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 355",
+    "Prerequisites": "PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 356",
+    "Prerequisites": "PLS 210 AND PLS 150",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 360",
+    "Prerequisites": "PLS 150",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 361",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 362",
+    "Prerequisites": "PLS 150 AND PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 363",
+    "Prerequisites": "PLS 140 AND PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 370",
+    "Prerequisites": "PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 374",
+    "Prerequisites": "PLS 120 AND PLS 150 AND PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 391",
+    "Prerequisites": "PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 392",
+    "Prerequisites": "PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 393",
+    "Prerequisites": "PLS 210 AND PLS 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 395",
+    "Prerequisites": "PLS 210 AND PLS 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 413",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 416",
+    "Prerequisites": "PLS 210 AND PLS 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 418",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 419",
+    "Prerequisites": "PLS 210 OR ( ANT 214 OR SOC 214 ) OR ( HST 274 OR WLL 274 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 420",
+    "Prerequisites": "Subject \"PHIL\" BETWEEN 100 and 199 OR Subject \"PHIL\" BETWEEN 200 and 299 OR Subject \"PHIL\" BETWEEN 300 and 399 OR Subject \"PHIL\" BETWEEN 400 and 499 OR PLS 120 OR ( PLS 328 OR REL 328 ) OR PLS 437",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 421",
+    "Prerequisites": "PLS 140",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 422",
+    "Prerequisites": "PLS 120 AND PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 424",
+    "Prerequisites": "PLS 120 AND PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 426",
+    "Prerequisites": "PLS 120 AND PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 431",
+    "Prerequisites": "PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 432",
+    "Prerequisites": "PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 435",
+    "Prerequisites": "PLS 140 AND PLS 210 AND PLS 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 439",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 441",
+    "Prerequisites": "PLS 140 AND PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 445",
+    "Prerequisites": "( PLS 140 OR PLS 150 ) AND PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 448",
+    "Prerequisites": "PLS 140",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 451",
+    "Prerequisites": "PLS 150 AND PLS 210 AND PLS 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 457",
+    "Prerequisites": "PLS 150 AND PLS 210 AND PLS 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 459",
+    "Prerequisites": "PLS 150 AND PLS 210 OR PLS 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 460",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 463",
+    "Prerequisites": "PLS 150 AND PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 469",
+    "Prerequisites": "PLS 150 AND PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 474",
+    "Prerequisites": "PLS 140 AND PLS 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "PLS 495",
+    "Prerequisites": "PLS 210 AND PLS 211",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "POL 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "POL 102",
+    "Prerequisites": "POL 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "POL 201",
+    "Prerequisites": "POL 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "REL 110",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "REL 212",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "REL 215",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "REL 273",
+    "Prerequisites": "Subject \"HST\" BETWEEN 100 and 199",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "REL 320",
+    "Prerequisites": "Subject \"HST\" BETWEEN 100 and 199",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "REL 435",
+    "Prerequisites": "ANT 140 OR ANT 231 OR ANT 232 OR ANT 240",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "REL 440",
+    "Prerequisites": "Subject \"REL\" BETWEEN 100 and 200 OR Subject \"REL\" BETWEEN 100 and 200 OR Subject \"HST\" BETWEEN 100 and 200",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "REL 451",
+    "Prerequisites": "HST 100 AND Subject \"HST\" BETWEEN 200 and 499 OR Subject \"REL\" BETWEEN 200 and 499",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "REL 462",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "RFL 305",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "RFL 312",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "RFL 356",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "RFL 403",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "RFL 469",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 201",
+    "Prerequisites": "MATH 162 AND ( PHYS 161 OR PHYS 171 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 202",
+    "Prerequisites": "MATH 162 AND ( PHYS 162 OR PHYS 172 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 203",
+    "Prerequisites": "MATH 162 AND ( PHYS 162 OR PHYS 172 OR ( PHYS 141 AND PHYS 142 ) )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 204",
+    "Prerequisites": "ROBT 203",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 205",
+    "Prerequisites": "MATH 162 AND ( PHYS 162 OR PHYS 172 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 206",
+    "Prerequisites": "CSCI 150 OR CSCI 151 OR ENG 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 301",
+    "Prerequisites": "ROBT 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 303",
+    "Prerequisites": "ROBT 202",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 304",
+    "Prerequisites": "ROBT 203",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 307",
+    "Prerequisites": "ROBT 204",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 308",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 310",
+    "Prerequisites": "MATH 162 AND MATH 273",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 312",
+    "Prerequisites": "ROBT 201 AND MATH 273",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 391",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 399",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 402",
+    "Prerequisites": "ROBT 204 AND ROBT 206",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 403",
+    "Prerequisites": "ROBT 303 AND ROBT 312",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 405",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 407",
+    "Prerequisites": "MATH 273 AND MATH 321 AND CSCI 152",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 414",
+    "Prerequisites": "CSCI 152",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 491",
+    "Prerequisites": "ROBT 391",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "ROBT 492",
+    "Prerequisites": "ROBT 491",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SCAI 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SMG 100",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SMG 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SMG 200",
+    "Prerequisites": "MATH 161 OR MATH 162",
+    "CoRequisites": null,
+    "AntiRequisites": "ECON 201 OR ECON 202"
+  },
+  {
+    "code": "SMG 210",
+    "Prerequisites": "SMG 100 AND MATH 162 AND PHYS 161",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SMG 400",
+    "Prerequisites": "( SMG 200 OR ECON 220 ) OR ECON 120 OR MATH 161 OR MATH 162",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 201",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 203",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 210",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 212",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 213",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 214",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 215",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 217",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 220",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 221",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 222",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": "( ANT 222 OR SOC 222 )"
+  },
+  {
+    "code": "SOC 223",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 301",
+    "Prerequisites": "SOC 101 OR SOC 115 OR ANT 110",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 310",
+    "Prerequisites": "SOC 101 OR SOC 115",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 313",
+    "Prerequisites": "SOC 101 OR SOC 115",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 317",
+    "Prerequisites": "SOC 101 OR Subject \"SOC\" BETWEEN 200 and 299 OR Subject \"SOC\" BETWEEN 200 and 299 OR ECON 102 OR PLS 120 OR PLS 150",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 318",
+    "Prerequisites": "SOC 101 OR SOC 115 OR SOC 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 320",
+    "Prerequisites": "SOC 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 322",
+    "Prerequisites": "SOC 201 OR SOC 203 OR ECON 211 OR PLS 210",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 330",
+    "Prerequisites": "SOC 201 OR ( ANT 214 OR SOC 214 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 350",
+    "Prerequisites": "SOC 201 OR SOC 203 OR SOC 210 OR SOC 211 OR SOC 213 OR SOC 215 OR SOC 217 OR SOC 220 OR SOC 221 OR SOC 223 OR SOC 301 OR SOC 310 OR SOC 314 OR SOC 317 OR SOC 318",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 375",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 386",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 389",
+    "Prerequisites": "CSCI 100 OR CSCI 115 OR ENG 101 AND Subject \"ANT\" BETWEEN 100 and 499 OR Subject \"SOC\" BETWEEN 100 and 499 AND SOC 203 OR PLS 211 OR PHIL 240 OR ( HST 274 OR WLL 274 ) OR ECON 301 OR NUSM 302 OR GEOL 307 OR NUR 403 OR LING 431",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 399",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 400",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 401",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 402",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 410",
+    "Prerequisites": "Subject \"SOC\" BETWEEN 200 and 299 OR Subject \"SOC\" BETWEEN 200 and 299 OR Subject \"SOC\" BETWEEN 300 and 399 OR Subject \"SOC\" BETWEEN 300 and 399",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 411",
+    "Prerequisites": "SOC 101 OR SOC 115 OR SOC 180 OR SOC 201 OR SOC 301",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 412",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 416",
+    "Prerequisites": "SOC 301",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 420",
+    "Prerequisites": "SOC 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 425",
+    "Prerequisites": "SOC 301",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 475",
+    "Prerequisites": "Subject \"SOC\" BETWEEN 200 and 299",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 482",
+    "Prerequisites": "( ANT 214 OR SOC 214 ) OR SOC 203",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 485",
+    "Prerequisites": "( SOC 201 AND SOC 203 ) OR ( PLS 210 AND PLS 211 ) OR ( SOC 101 AND ECON 301 )",
+    "CoRequisites": null,
+    "AntiRequisites": "CSCI 235 OR ECON 318 OR CSCI 344 OR PETE 410 OR CSCI 447 OR MATH 449 OR ELCE 455"
+  },
+  {
+    "code": "SOC 498",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SOC 499",
+    "Prerequisites": "SOC 498",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SPA 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SPA 102",
+    "Prerequisites": "SPA 101",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SPA 201",
+    "Prerequisites": "SPA 102",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SPA 202",
+    "Prerequisites": "SPA 201",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SPA 254",
+    "Prerequisites": "Subject \"WLL\" BETWEEN 100 and 499 OR Subject \"HST\" BETWEEN 100 and 499",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SPA 311",
+    "Prerequisites": "SPA 202",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SPA 314",
+    "Prerequisites": "SPA 202",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SPA 351",
+    "Prerequisites": "Subject \"WLL\" BETWEEN 200 and 299",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SSH 111",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SSH 300",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SSH 301",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "SSH 398",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "TUR 100",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "TUR 180",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "TUR 230",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "TUR 231",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "TUR 235",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "TUR 271",
+    "Prerequisites": "HST 100",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "TUR 272",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "TUR 280",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "TUR 305",
+    "Prerequisites": "KAZ 202 OR KLL 103",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "TUR 375",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "TUR 380",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "TUR 411",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "TUR 412",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "TUR 451",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "TUR 480",
+    "Prerequisites": "LING 131 OR LING 130 OR LING 140 OR LING 240 OR LING 270 OR LING 273 OR LING 277 OR LING 278 OR ( LING 280 OR TUR 280 ) OR LING 375 OR LING 374 OR LING 470",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 101",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 135",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 150",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 160",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 200",
+    "Prerequisites": "( WCS 150 OR ASC 100 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 201",
+    "Prerequisites": "WCS 101 OR WCS 150",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 203",
+    "Prerequisites": "WCS 101 OR WCS 200",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 204",
+    "Prerequisites": "WCS 101 OR ( WCS 150 OR ASC 100 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 205",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 210",
+    "Prerequisites": "ASC 100 OR TEST 101 OR ( WCS 150 OR ASC 100 )",
+    "CoRequisites": null,
+    "AntiRequisites": "WCS 200 OR WCS 220 OR WCS 230 OR WCS 240 OR WCS 250 OR ( WCS 260 OR WLL 235 ) OR WCS 270"
+  },
+  {
+    "code": "WCS 220",
+    "Prerequisites": "( WCS 150 OR ASC 100 )",
+    "CoRequisites": null,
+    "AntiRequisites": "( WCS 210 OR ASC 200 )"
+  },
+  {
+    "code": "WCS 230",
+    "Prerequisites": "( WCS 150 OR ASC 100 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 240",
+    "Prerequisites": "( WCS 150 OR ASC 100 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 250",
+    "Prerequisites": "( WCS 150 OR ASC 100 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 260",
+    "Prerequisites": "( WCS 150 OR ASC 100 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 270",
+    "Prerequisites": "( WCS 150 OR ASC 100 )",
+    "CoRequisites": null,
+    "AntiRequisites": "( WCS 210 OR ASC 200 )"
+  },
+  {
+    "code": "WCS 300",
+    "Prerequisites": "WCS 200 OR WCS 270",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 301",
+    "Prerequisites": "WCS 300",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 304",
+    "Prerequisites": "WCS 240",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 305",
+    "Prerequisites": "WCS 304 OR SSH 300",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 362",
+    "Prerequisites": "( WCS 260 OR WLL 235 ) OR WCS 240",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 390",
+    "Prerequisites": "( WCS 150 OR ASC 100 ) AND ( WCS 220 OR WCS 230 OR WCS 250 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 391",
+    "Prerequisites": "WCS 390",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 392",
+    "Prerequisites": "WCS 391",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 393",
+    "Prerequisites": "WCS 392",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 394",
+    "Prerequisites": "WCS 393",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 462",
+    "Prerequisites": "( WCS 260 OR WLL 235 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WCS 465",
+    "Prerequisites": "( WCS 260 OR WLL 235 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 110",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 171",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": "( ANT 277 OR WLL 271 )"
+  },
+  {
+    "code": "WLL 201",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 209",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 211",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 218",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 235",
+    "Prerequisites": "( WCS 150 OR ASC 100 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 237",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 241",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 244",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 245",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 248",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 254",
+    "Prerequisites": "Subject \"WLL\" BETWEEN 100 and 499 OR Subject \"HST\" BETWEEN 100 and 499",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 271",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 274",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 313",
+    "Prerequisites": "Subject \"WLL\" BETWEEN 100 and 499 OR Subject \"HST\" BETWEEN 100 and 499",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 333",
+    "Prerequisites": "Subject \"WLL\" BETWEEN 200 and 299",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 334",
+    "Prerequisites": "Subject \"WLL\" BETWEEN 100 and 399",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 340",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 341",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 349",
+    "Prerequisites": "WLL 101 OR ( WLL 102 OR PHIL 102 ) OR WLL 110 OR WLL 111 OR WLL 121 OR WLL 155 OR ( WLL 171 OR ANT 175 ) OR WLL 201 OR WLL 209 OR WLL 210 OR WLL 211 OR WLL 212 OR ( WLL 213 OR SPA 211 ) OR WLL 218 OR WLL 219 OR WLL 220 OR WLL 221 OR WLL 222 OR WLL 231 OR WLL 240 OR WLL 241 OR WLL 243 OR WLL 244 OR WLL 246 OR WLL 247 OR WLL 248 OR WLL 250 OR WLL 251 OR WLL 253 OR ( WLL 254 OR SPA 254 ) OR WLL 255 OR WLL 257 OR WLL 291",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 351",
+    "Prerequisites": "Subject \"WLL\" BETWEEN 200 and 299",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 359",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 375",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 377",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 385",
+    "Prerequisites": "ANT 110 OR SOC 101 OR WLL 121 OR ( WLL 102 OR PHIL 102 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 399",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 400",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 401",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 410",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 412",
+    "Prerequisites": "Subject \"WLL\" BETWEEN 100 and 399",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 440",
+    "Prerequisites": "Subject \"WLL\" BETWEEN 100 and 499",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 441",
+    "Prerequisites": "Subject \"HST\" BETWEEN 200 and 299 OR Subject \"HST\" BETWEEN 300 and 399 OR Subject \"WLL\" BETWEEN 200 and 299 OR Subject \"WLL\" BETWEEN 300 and 399",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 447",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 451",
+    "Prerequisites": "WLL 201 OR WLL 209 OR WLL 210 OR WLL 211 OR WLL 212 OR ( WLL 213 OR SPA 211 ) OR WLL 218 OR WLL 219 OR WLL 220 OR WLL 221 OR WLL 222 OR WLL 231 OR WLL 240 OR WLL 241 OR WLL 243 OR WLL 244 OR WLL 349 OR WLL 246 OR WLL 247 OR WLL 248 OR WLL 250 OR WLL 251 OR WLL 253 OR ( WLL 254 OR SPA 254 ) OR WLL 255 OR WLL 257 OR WLL 291",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 462",
+    "Prerequisites": "( WCS 260 OR WLL 235 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 465",
+    "Prerequisites": "( WCS 260 OR WLL 235 )",
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 498",
+    "Prerequisites": null,
+    "CoRequisites": null,
+    "AntiRequisites": null
+  },
+  {
+    "code": "WLL 499",
+    "Prerequisites": "WLL 498",
+    "CoRequisites": null,
+    "AntiRequisites": null
   }
 ]
