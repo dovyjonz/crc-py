@@ -126,43 +126,48 @@ class CourseTransformer(Transformer):
             print(f"expression:\n {expr}")
             print(" ->\n ", end="")
 
-        match expr:
-            case [singleton]:
-                if self.debug:
-                    print(singleton, "\n")
-                return singleton
+        if len(expr) != 1:
+            raise RuntimeError(f"expression expected a single child, got: {expr!r}")
+        if self.debug:
+            print(expr[0], "\n")
+        return expr[0]
 
-            case [Course(_) as left_course, Token('DISJUNCTION', 'OR'), Course(_) as right_course]:
-                course_disjunction = CourseDisjunction(left_course, right_course)
-                if self.debug:
-                    print(course_disjunction, "\n")
-                return course_disjunction
-            case [CourseDisjunction(_, _) as disjunction, Token('DISJUNCTION', 'OR'), Course(_) as course] | [CourseDisjunction(_, _) as disjunction, Token('DISJUNCTION', 'OR'), CourseConjunction(_, _) as course] | [CourseConjunction(_, _) as disjunction, Token('DISJUNCTION', 'OR'), CourseConjunction(_, _) as course]:
-                course_disjunction = CourseDisjunction(disjunction, course)
-                if self.debug:
-                    print(course_disjunction, "\n")
-                return course_disjunction
-            case [CourseConjunction(_, _) as conjunction, Token('DISJUNCTION', 'OR'), Course(_) as course] | [Course(_) as course, Token('DISJUNCTION', 'OR'),  CourseConjunction(_, _) as conjunction] :
-                course_disjunction = CourseDisjunction(conjunction, course)
-                if self.debug:
-                    print(course_disjunction, "\n")
-                return course_disjunction
+    def disjunction_expression(self, expr):
+        if self.debug:
+            print(f"disjunction_expression:\n {expr}")
+            print(" ->\n ", end="")
+        if len(expr) == 1:
+            return expr[0]
+        if len(expr) != 3:
+            raise RuntimeError(f"disjunction_expression expected 1 or 3 children, got: {expr!r}")
+        left, op, right = expr
+        if not (isinstance(op, Token) and op.type == "DISJUNCTION"):
+            raise RuntimeError(f"Unexpected operator token in disjunction_expression: {op!r}")
+        course_disjunction = CourseDisjunction(left, right)
+        if self.debug:
+            print(course_disjunction, "\n")
+        return course_disjunction
 
-            case [Course(_) as left_course, Token('CONJUNCTION', _), Course(_) as right_course] | [Course(_) as left_course, Token('CONJUNCTION', _), CourseDisjunction(_, _) as right_course] | [CourseDisjunction(_, _) as left_course, Token('CONJUNCTION', _), CourseDisjunction(_, _) as right_course] | [CourseDisjunction(_, _) as left_course, Token('CONJUNCTION', _), Course(_) as right_course]:
-                course_conjunction = CourseConjunction(left_course, right_course)
-                if self.debug:
-                    print(course_conjunction, "\n")
-                return course_conjunction
-            case [CourseConjunction(_, _) as conjunction, Token('CONJUNCTION', _), Course(_) as course] | [CourseConjunction(_, _) as conjunction, Token('CONJUNCTION', _), CourseConjunction(_, _) as course] | [Course(_) as conjunction, Token('CONJUNCTION', _), CourseConjunction(_, _) as course] | [CourseConjunction(_, _) as conjunction, Token('CONJUNCTION', _), CourseDisjunction(_, _) as course]:
-                course_conjunction = CourseConjunction(conjunction, course)
-                if self.debug:
-                    print(course_conjunction, "\n")
-                return course_conjunction
-            case _:
-                if self.debug:
-                    raise RuntimeError(f"Failed to match expression: [{expr}]")
-                print(expr, "(noop)", "\n")
-                return expr
+    def conjunction_expression(self, expr):
+        if self.debug:
+            print(f"conjunction_expression:\n {expr}")
+            print(" ->\n ", end="")
+        if len(expr) == 1:
+            return expr[0]
+        if len(expr) != 3:
+            raise RuntimeError(f"conjunction_expression expected 1 or 3 children, got: {expr!r}")
+        left, op, right = expr
+        if not (isinstance(op, Token) and op.type == "CONJUNCTION"):
+            raise RuntimeError(f"Unexpected operator token in conjunction_expression: {op!r}")
+        course_conjunction = CourseConjunction(left, right)
+        if self.debug:
+            print(course_conjunction, "\n")
+        return course_conjunction
+
+    def atom(self, expr):
+        if len(expr) != 1:
+            raise RuntimeError(f"atom expected a single child, got: {expr!r}")
+        return expr[0]
 
 
 class Parser:
@@ -190,4 +195,3 @@ class Parser:
 
         tree = self.parse(expr)
         return transformer.transform(tree)
-
