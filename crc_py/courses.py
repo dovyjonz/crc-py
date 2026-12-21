@@ -118,7 +118,7 @@ class AdjoinCourse:
         self.add(adjoin_course.courses)
 
     def _code(self) -> str:
-        course_list = list(map(lambda x: str(x), self.courses))
+        course_list = list(map(lambda x: x._code(), self.courses))
         course_list.sort()
 
         ret = ""
@@ -128,7 +128,7 @@ class AdjoinCourse:
         return ret[:-1]
 
     def __repr__(self) -> str:
-        course_list = list(map(lambda x: str(x), self.courses))
+        course_list = list(map(lambda x: x._code(), self.courses))
         course_list.sort()
 
         ret = ""
